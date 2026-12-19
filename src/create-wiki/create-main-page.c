@@ -4,7 +4,7 @@ void create_main_page(char *wiki_name)
 {
     int main_page_template_length = 250;
     char *main_page_template_content = malloc(main_page_template_length * sizeof(char));
-    const char *path = "../templates/main-page-template.html";
+    const char *path = "../src/templates/main-page-template.html";
     FILE * main_page_template = fopen(path, "r");
     FILE * main_page = fopen(wiki_name, "w");
     if(main_page_template && main_page)
