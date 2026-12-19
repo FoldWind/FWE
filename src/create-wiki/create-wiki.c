@@ -4,6 +4,6 @@
 int main(int argc, char *argv[])
 {
     char *wiki_name = get_wiki_name(argc, argv);
-    create_main_page(argc, argv, wiki_name);
+    create_main_page(wiki_name);
     return 0;
 }
