@@ -1,9 +1,11 @@
 #include <stdio.h>
 #include "create-main-page.h"
 #include "get-wiki-name.h"
+#include "get-wiki-language.h"
 int main(int argc, char *argv[])
 {
+    char *wiki_language = get_wiki_language(argc, argv);
     char *wiki_name = get_wiki_name(argc, argv);
-    create_main_page(wiki_name);
+    create_main_page(wiki_name, wiki_language);
     return 0;
 }
