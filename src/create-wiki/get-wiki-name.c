@@ -1,6 +1,7 @@
 #include <string.h>
 #include <stdio.h>
 #include <stdlib.h>
+#include <locale.h>
 char *get_wiki_name(int argc, char *argv[])
 {
     int wiki_name_length = 36;

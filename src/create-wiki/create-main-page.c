@@ -2,6 +2,7 @@
 #include <stdlib.h>
 #include <string.h>
 #include <windows.h>
+#include <locale.h>
 void create_main_page(char *wiki_name, char *wiki_language)
 {
     int main_page_template_content_length = 250;

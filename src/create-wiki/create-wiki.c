@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include <locale.h>
 #include "create-main-page.h"
 #include "get-wiki-name.h"
 #include "get-wiki-language.h"
