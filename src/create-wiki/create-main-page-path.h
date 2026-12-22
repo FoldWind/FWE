@@ -1,0 +1,16 @@
+char* create_main_page_path(char *wiki_name, char *wiki_language);
+const char *pre_path_main_page;
+const char *command_pre;
+int path_main_page_length;
+int command_create_directory_length;
+int prefix_length;
+int language_length;
+int name_length;
+int command_pre_length;
+static char path_main_page_absolute;
+char exe_path;
+char root;
+char dir_path;
+char *path_main_page;
+char *command_create_directory;
+char *slash;

@@ -6,14 +6,21 @@
     <title>
         Создать вики
     </title>
+    <link rel = "stylesheet" href = "../../../static/style.css">
+    <script src = "../../../static/app.js" defer></script>
 </head>
 <body>
     <form method = "post" action = "/ru/create_wiki/submit">
     <input type = "text" name = "title" placeholder = "Название вики">
-    <input type = "text" name = "language" placeholder = "Язык вики">
+    <input list = "languages" type = "text" name = "language" placeholder = "Язык вики">
     <button type = "submit">
         Создать вики
     </button>
     </form>
+    <datalist id = "languages">
+        <option value = "en" label = "Английский"/>
+        <option value = "ru" label = "Русский"/>
+    </datalist>
+</datalist>
 </body>
 </html>
