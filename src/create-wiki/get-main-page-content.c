@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <locale.h>
-char *get_main_page_content(char *wiki_name, char *wiki_language, char *path_template, char* path_main_page_absolute)
+char *get_main_page_content(char* path_main_page_absolute)
 {
     int character;
     int main_page_content_length = 250;
@@ -13,7 +13,7 @@ char *get_main_page_content(char *wiki_name, char *wiki_language, char *path_tem
         fprintf(stderr, "get_main_page_content: cannot open page %s\n", path_main_page_absolute);
         free(main_page_content);
     }
-    while ((character = fgetc(main_page)) != EOF)
+    while((character = fgetc(main_page)) != EOF)
     {
         main_page_content[position] = (char)character;
         position++;
