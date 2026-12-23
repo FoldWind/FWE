@@ -5,7 +5,7 @@
 #include <locale.h>
 char* create_main_page_path(char *wiki_name, char *wiki_language)
 {
-    const char *pre_path_main_page = "..\\..\\wikies\\views\\";
+    const char *pre_path_main_page = "..\\..\\host\\views\\wikies\\";
     const char *command_pre = "mkdir \"";
     int path_main_page_length = 300;
     int command_create_directory_length = 300;
@@ -43,7 +43,7 @@ char* create_main_page_path(char *wiki_name, char *wiki_language)
         path_main_page[prefix_length + language_length + 1 + counter] = wiki_name[counter];
     }
     path_main_page[prefix_length + language_length + 1 + name_length] = '\0';
-    snprintf(dir_path, sizeof(dir_path), "%s\\wikies\\views\\%s\\%s%s", root, wiki_language, wiki_name, suffix);
+    snprintf(dir_path, sizeof(dir_path), "%s\\host\\views\\wikies\\%s\\%s%s", root, wiki_language, wiki_name, suffix);
     snprintf(path_main_page_absolute, sizeof(path_main_page_absolute), "%s\\%s%s.csp", dir_path, wiki_name, suffix);
     for(int counter = 0; counter < command_pre_length; counter++)
     {

@@ -3,6 +3,7 @@
 #include <windows.h>
 char *get_env_path(char *wiki_name, char *wiki_language)
 {
+    char suffix[10] = " вики";
     char exe_path[MAX_PATH];
     char root[MAX_PATH];
     char dir_path[MAX_PATH];
@@ -24,7 +25,7 @@ char *get_env_path(char *wiki_name, char *wiki_language)
         fprintf(stderr, "create_env: bad exe path\n");
     }
     *slash = '\0';
-    snprintf(dir_path, sizeof(dir_path), "%s\\wikies\\views\\%s\\%s", root, wiki_language, wiki_name);
-    snprintf(path_env_absolute, sizeof(path_env_absolute), "%s\\.env", dir_path);
+    snprintf(dir_path, sizeof(dir_path), "%s\\host\\views\\wikies\\%s\\%s", root, wiki_language, wiki_name);
+    snprintf(path_env_absolute, sizeof(path_env_absolute), "%s%s\\.env", dir_path, suffix);
     return path_env_absolute;
 }
