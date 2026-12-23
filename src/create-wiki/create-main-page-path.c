@@ -19,6 +19,7 @@ char* create_main_page_path(char *wiki_name, char *wiki_language)
     static char path_main_page_absolute[MAX_PATH];
     char *path_main_page = malloc(path_main_page_length * sizeof(char));
     char *command_create_directory = malloc(command_create_directory_length * sizeof(char));
+    char suffix[10] = " вики";
     if (GetModuleFileNameA(NULL, exe_path, MAX_PATH) == 0)
     {
         fprintf(stderr, "create_wiki: cannot get exe path\n");
@@ -42,8 +43,8 @@ char* create_main_page_path(char *wiki_name, char *wiki_language)
         path_main_page[prefix_length + language_length + 1 + counter] = wiki_name[counter];
     }
     path_main_page[prefix_length + language_length + 1 + name_length] = '\0';
-    snprintf(dir_path, sizeof(dir_path), "%s\\wikies\\views\\%s\\%s", root, wiki_language, wiki_name);
-    snprintf(path_main_page_absolute, sizeof(path_main_page_absolute), "%s\\%s.csp", dir_path, wiki_name);
+    snprintf(dir_path, sizeof(dir_path), "%s\\wikies\\views\\%s\\%s%s", root, wiki_language, wiki_name, suffix);
+    snprintf(path_main_page_absolute, sizeof(path_main_page_absolute), "%s\\%s%s.csp", dir_path, wiki_name, suffix);
     for(int counter = 0; counter < command_pre_length; counter++)
     {
         command_create_directory[counter] = command_pre[counter];

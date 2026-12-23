@@ -13,4 +13,5 @@ char root;
 char dir_path;
 char *path_main_page;
 char *command_create_directory;
+char suffix[5];
 char *slash;
