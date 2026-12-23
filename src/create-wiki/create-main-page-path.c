@@ -44,7 +44,7 @@ char* create_main_page_path(char *wiki_name, char *wiki_language)
     }
     path_main_page[prefix_length + language_length + 1 + name_length] = '\0';
     snprintf(dir_path, sizeof(dir_path), "%s\\host\\views\\wikies\\%s\\%s%s", root, wiki_language, wiki_name, suffix);
-    snprintf(path_main_page_absolute, sizeof(path_main_page_absolute), "%s\\%s%s.csp", dir_path, wiki_name, suffix);
+    snprintf(path_main_page_absolute, sizeof(path_main_page_absolute), "%s\\%s%s.html", dir_path, wiki_name, suffix);
     for(int counter = 0; counter < command_pre_length; counter++)
     {
         command_create_directory[counter] = command_pre[counter];

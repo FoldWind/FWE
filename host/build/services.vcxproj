@@ -444,16 +444,16 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
     </CustomBuild>
   </ItemGroup>
   <ItemGroup>
-    <CustomBuild Include="D:\FWE\host\build\CMakeFiles\42e29513628bb473c6d07f3b70b3b4ec\Test_viki.h.rule">
-      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Generating Test_viki.h, Test_viki.cc</Message>
+    <CustomBuild Include="D:\FWE\host\build\CMakeFiles\42e29513628bb473c6d07f3b70b3b4ec\wiki_page_ru.h.rule">
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Generating wiki_page_ru.h, wiki_page_ru.cc</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
 cd D:\FWE\host\build
 if %errorlevel% neq 0 goto :cmEnd
 D:
 if %errorlevel% neq 0 goto :cmEnd
-D:\Programs\CMake\bin\cmake.exe -E copy "D:/FWE/host/views/wikies/ru/Тест вики/Тест вики.csp" D:/FWE/host/build/Test_viki.csp
+D:\Programs\CMake\bin\cmake.exe -E copy D:/FWE/host/views/wikies/_wiki_page_ru.csp D:/FWE/host/build/wiki_page_ru.csp
 if %errorlevel% neq 0 goto :cmEnd
-D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view Test_viki.csp
+D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view wiki_page_ru.csp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -461,18 +461,18 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\FWE\host\views\wikies\ru\Тест вики\Тест вики.csp;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\FWE\host\build\Test_viki.h;D:\FWE\host\build\Test_viki.cc</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\FWE\host\views\wikies\_wiki_page_ru.csp;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\FWE\host\build\wiki_page_ru.h;D:\FWE\host\build\wiki_page_ru.cc</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
-      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Generating Test_viki.h, Test_viki.cc</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Generating wiki_page_ru.h, wiki_page_ru.cc</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
 cd D:\FWE\host\build
 if %errorlevel% neq 0 goto :cmEnd
 D:
 if %errorlevel% neq 0 goto :cmEnd
-D:\Programs\CMake\bin\cmake.exe -E copy "D:/FWE/host/views/wikies/ru/Тест вики/Тест вики.csp" D:/FWE/host/build/Test_viki.csp
+D:\Programs\CMake\bin\cmake.exe -E copy D:/FWE/host/views/wikies/_wiki_page_ru.csp D:/FWE/host/build/wiki_page_ru.csp
 if %errorlevel% neq 0 goto :cmEnd
-D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view Test_viki.csp
+D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view wiki_page_ru.csp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -480,18 +480,18 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\FWE\host\views\wikies\ru\Тест вики\Тест вики.csp;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\FWE\host\build\Test_viki.h;D:\FWE\host\build\Test_viki.cc</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\FWE\host\views\wikies\_wiki_page_ru.csp;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\FWE\host\build\wiki_page_ru.h;D:\FWE\host\build\wiki_page_ru.cc</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
-      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Generating Test_viki.h, Test_viki.cc</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Generating wiki_page_ru.h, wiki_page_ru.cc</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
 cd D:\FWE\host\build
 if %errorlevel% neq 0 goto :cmEnd
 D:
 if %errorlevel% neq 0 goto :cmEnd
-D:\Programs\CMake\bin\cmake.exe -E copy "D:/FWE/host/views/wikies/ru/Тест вики/Тест вики.csp" D:/FWE/host/build/Test_viki.csp
+D:\Programs\CMake\bin\cmake.exe -E copy D:/FWE/host/views/wikies/_wiki_page_ru.csp D:/FWE/host/build/wiki_page_ru.csp
 if %errorlevel% neq 0 goto :cmEnd
-D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view Test_viki.csp
+D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view wiki_page_ru.csp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -499,18 +499,18 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\FWE\host\views\wikies\ru\Тест вики\Тест вики.csp;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\FWE\host\build\Test_viki.h;D:\FWE\host\build\Test_viki.cc</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\FWE\host\views\wikies\_wiki_page_ru.csp;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\FWE\host\build\wiki_page_ru.h;D:\FWE\host\build\wiki_page_ru.cc</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
-      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Generating Test_viki.h, Test_viki.cc</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Generating wiki_page_ru.h, wiki_page_ru.cc</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
 cd D:\FWE\host\build
 if %errorlevel% neq 0 goto :cmEnd
 D:
 if %errorlevel% neq 0 goto :cmEnd
-D:\Programs\CMake\bin\cmake.exe -E copy "D:/FWE/host/views/wikies/ru/Тест вики/Тест вики.csp" D:/FWE/host/build/Test_viki.csp
+D:\Programs\CMake\bin\cmake.exe -E copy D:/FWE/host/views/wikies/_wiki_page_ru.csp D:/FWE/host/build/wiki_page_ru.csp
 if %errorlevel% neq 0 goto :cmEnd
-D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view Test_viki.csp
+D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view wiki_page_ru.csp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -518,8 +518,8 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\FWE\host\views\wikies\ru\Тест вики\Тест вики.csp;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\FWE\host\build\Test_viki.h;D:\FWE\host\build\Test_viki.cc</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\FWE\host\views\wikies\_wiki_page_ru.csp;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\FWE\host\build\wiki_page_ru.h;D:\FWE\host\build\wiki_page_ru.cc</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
     </CustomBuild>
   </ItemGroup>
@@ -583,7 +583,8 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
   <ItemGroup>
     <ClCompile Include="D:\FWE\host\main.cc" />
     <ClCompile Include="D:\FWE\host\build\Sozdat_viki.cc" />
-    <ClCompile Include="D:\FWE\host\build\Test_viki.cc" />
+    <ClCompile Include="D:\FWE\host\build\wiki_page_ru.cc" />
+    <ClCompile Include="D:\FWE\host\controllers\WikiCtrl.cc" />
     <ClCompile Include="D:\FWE\host\controllers\create_wiki_controller.cc" />
   </ItemGroup>
   <ItemGroup />
