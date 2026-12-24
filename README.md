@@ -14,7 +14,7 @@
 - vcpkg install drogon:x64-windows
 - vcpkg install drogon[core,ctl,sqlite3,postgres,orm]:x64-windows --recurse
 ## Копирование репозитория
-- git clone https://github.com/FoldWind/FWE
+- git clone https://github.com/FoldWind/FWE/tree/main
 # Эксплуатация
 ## Запуск вики-движка
 - .\build\Release\services.exe  
