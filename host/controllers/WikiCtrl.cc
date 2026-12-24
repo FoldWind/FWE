@@ -74,7 +74,7 @@ void WikiCtrl::getPage(const HttpRequestPtr& req, std::function<void(const HttpR
         content_body = "<p>Страница не найдена. Создайте файл <code>" + page_name + ".html</code>.</p>";
     }
     HttpViewData data;
-    data.insert("title", wiki_name + " — " + page_name);
+    data.insert("title", page_name);
     data.insert("content", content_body);
     auto resp = HttpResponse::newHttpViewResponse("wiki_page_ru", data);
     callback(resp);

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <title>
-        {{title}}
+        [[title]]
     </title>
     <link rel = "stylesheet" href = "/static/style.css">
 </head>
@@ -17,9 +17,9 @@
     </header>
     <main>
         <h1>
-            {{title}}
+            [[title]]
         </h1>
-        {{content}}
+        [[!content]]
     </main>
     <footer>
     </footer>

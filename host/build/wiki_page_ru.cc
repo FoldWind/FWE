@@ -24,7 +24,16 @@ std::string wiki_page_ru::genText(const DrTemplateData &wiki_page_ru_view_data)
 	wiki_page_ru_tmp_stream << "<head>\n";
 	wiki_page_ru_tmp_stream << "    <meta charset=\"UTF-8\">\n";
 	wiki_page_ru_tmp_stream << "    <title>\n";
-	wiki_page_ru_tmp_stream << "        {{title}}\n";
+	wiki_page_ru_tmp_stream << "        ";
+	{
+		auto &val = wiki_page_ru_view_data["title"];
+		if (val.type() == typeid(const char *)) {
+			wiki_page_ru_tmp_stream<<*(std::any_cast<const char *>(&val));
+		} else if (val.type() == typeid(std::string) || val.type() == typeid(const std::string)) {
+			wiki_page_ru_tmp_stream<< *(std::any_cast<const std::string>(&val));
+		}
+	}
+	wiki_page_ru_tmp_stream << "\n";
 	wiki_page_ru_tmp_stream << "    </title>\n";
 	wiki_page_ru_tmp_stream << "    <link rel = \"stylesheet\" href = \"/static/style.css\">\n";
 	wiki_page_ru_tmp_stream << "</head>\n";
@@ -38,9 +47,27 @@ std::string wiki_page_ru::genText(const DrTemplateData &wiki_page_ru_view_data)
 	wiki_page_ru_tmp_stream << "    </header>\n";
 	wiki_page_ru_tmp_stream << "    <main>\n";
 	wiki_page_ru_tmp_stream << "        <h1>\n";
-	wiki_page_ru_tmp_stream << "            {{title}}\n";
+	wiki_page_ru_tmp_stream << "            ";
+	{
+		auto &val = wiki_page_ru_view_data["title"];
+		if (val.type() == typeid(const char *)) {
+			wiki_page_ru_tmp_stream<<*(std::any_cast<const char *>(&val));
+		} else if (val.type() == typeid(std::string) || val.type() == typeid(const std::string)) {
+			wiki_page_ru_tmp_stream<< *(std::any_cast<const std::string>(&val));
+		}
+	}
+	wiki_page_ru_tmp_stream << "\n";
 	wiki_page_ru_tmp_stream << "        </h1>\n";
-	wiki_page_ru_tmp_stream << "        {{content}}\n";
+	wiki_page_ru_tmp_stream << "        ";
+	{
+		auto &val = wiki_page_ru_view_data["!content"];
+		if (val.type() == typeid(const char *)) {
+			wiki_page_ru_tmp_stream<<*(std::any_cast<const char *>(&val));
+		} else if (val.type() == typeid(std::string) || val.type() == typeid(const std::string)) {
+			wiki_page_ru_tmp_stream<< *(std::any_cast<const std::string>(&val));
+		}
+	}
+	wiki_page_ru_tmp_stream << "\n";
 	wiki_page_ru_tmp_stream << "    </main>\n";
 	wiki_page_ru_tmp_stream << "    <footer>\n";
 	wiki_page_ru_tmp_stream << "    </footer>\n";
