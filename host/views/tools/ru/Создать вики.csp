@@ -11,15 +11,18 @@
 </head>
 <body>
     <form method = "post" action = "/tools/ru/Создать вики/submit">
-    <input type = "text" name = "title" placeholder = "Название вики">
-    <input list = "languages" type = "text" name = "language" placeholder = "Язык вики">
+    <input type = "text" name = "title" placeholder = "Название вики" required>
+    <select name = "language" required>
+        <option value = "" disabled selected>
+            Язык вики
+        </option>
+        <option value = "ru">
+            Русский
+        </option>
+    </select>
     <button type = "submit">
         Создать вики
     </button>
     </form>
-    <datalist id = "languages">
-        <option value = "en" label = "Английский"/>
-        <option value = "ru" label = "Русский"/>
-    </datalist>
 </body>
 </html>
