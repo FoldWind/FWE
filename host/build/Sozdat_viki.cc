@@ -27,8 +27,6 @@ std::string Sozdat_viki::genText(const DrTemplateData &Sozdat_viki_view_data)
 	Sozdat_viki_tmp_stream << "    <title>\n";
 	Sozdat_viki_tmp_stream << "        Создать вики\n";
 	Sozdat_viki_tmp_stream << "    </title>\n";
-	Sozdat_viki_tmp_stream << "    <link rel = \"stylesheet\" href = \"../../../static/style.css\">\n";
-	Sozdat_viki_tmp_stream << "    <script src = \"../../../static/app.js\" defer></script>\n";
 	Sozdat_viki_tmp_stream << "</head>\n";
 	Sozdat_viki_tmp_stream << "<body>\n";
 	Sozdat_viki_tmp_stream << "    <form method = \"post\" action = \"/tools/ru/Создать вики/submit\">\n";

@@ -5,7 +5,6 @@
 file(GLOB_RECURSE NEW_GLOB LIST_DIRECTORIES false "D:/FWE/host/controllers/*.cc")
 set(OLD_GLOB
   "D:/FWE/host/controllers/WikiCtrl.cc"
-  "D:/FWE/host/controllers/create_wiki_controller.cc"
   )
 if(NOT "${NEW_GLOB}" STREQUAL "${OLD_GLOB}")
   message("-- GLOB mismatch!")
@@ -43,6 +42,7 @@ endif()
 file(GLOB_RECURSE NEW_GLOB LIST_DIRECTORIES false "D:/FWE/host/views/*.csp")
 set(OLD_GLOB
   "D:/FWE/host/views/tools/ru/Создать вики.csp"
+  "D:/FWE/host/views/wikies/_create_page_ru.csp"
   "D:/FWE/host/views/wikies/_wiki_page_ru.csp"
   )
 if(NOT "${NEW_GLOB}" STREQUAL "${OLD_GLOB}")

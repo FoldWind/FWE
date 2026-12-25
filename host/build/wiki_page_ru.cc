@@ -22,7 +22,7 @@ std::string wiki_page_ru::genText(const DrTemplateData &wiki_page_ru_view_data)
 	wiki_page_ru_tmp_stream << "<!DOCTYPE html>\n";
 	wiki_page_ru_tmp_stream << "<html lang = \"ru\">\n";
 	wiki_page_ru_tmp_stream << "<head>\n";
-	wiki_page_ru_tmp_stream << "    <meta charset=\"UTF-8\">\n";
+	wiki_page_ru_tmp_stream << "    <meta charset = \"UTF-8\">\n";
 	wiki_page_ru_tmp_stream << "    <title>\n";
 	wiki_page_ru_tmp_stream << "        ";
 	{
@@ -35,13 +35,33 @@ std::string wiki_page_ru::genText(const DrTemplateData &wiki_page_ru_view_data)
 	}
 	wiki_page_ru_tmp_stream << "\n";
 	wiki_page_ru_tmp_stream << "    </title>\n";
-	wiki_page_ru_tmp_stream << "    <link rel = \"stylesheet\" href = \"/static/style.css\">\n";
 	wiki_page_ru_tmp_stream << "</head>\n";
 	wiki_page_ru_tmp_stream << "<body>\n";
 	wiki_page_ru_tmp_stream << "    <header>\n";
 	wiki_page_ru_tmp_stream << "        <nav>\n";
 	wiki_page_ru_tmp_stream << "            <a href = \"/tools/ru/Создать вики\">\n";
 	wiki_page_ru_tmp_stream << "                Создать вики\n";
+	wiki_page_ru_tmp_stream << "            </a>\n";
+	wiki_page_ru_tmp_stream << "            <a href = \"/wikies/";
+	{
+		auto &val = wiki_page_ru_view_data["lang"];
+		if (val.type() == typeid(const char *)) {
+			wiki_page_ru_tmp_stream<<*(std::any_cast<const char *>(&val));
+		} else if (val.type() == typeid(std::string) || val.type() == typeid(const std::string)) {
+			wiki_page_ru_tmp_stream<< *(std::any_cast<const std::string>(&val));
+		}
+	}
+	wiki_page_ru_tmp_stream << "/";
+	{
+		auto &val = wiki_page_ru_view_data["wiki_name"];
+		if (val.type() == typeid(const char *)) {
+			wiki_page_ru_tmp_stream<<*(std::any_cast<const char *>(&val));
+		} else if (val.type() == typeid(std::string) || val.type() == typeid(const std::string)) {
+			wiki_page_ru_tmp_stream<< *(std::any_cast<const std::string>(&val));
+		}
+	}
+	wiki_page_ru_tmp_stream << "/Служебная: создать страницу\">\n";
+	wiki_page_ru_tmp_stream << "                Создать страницу\n";
 	wiki_page_ru_tmp_stream << "            </a>\n";
 	wiki_page_ru_tmp_stream << "        </nav>\n";
 	wiki_page_ru_tmp_stream << "    </header>\n";

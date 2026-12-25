@@ -14,6 +14,22 @@ endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd
+^D:\FWE\HOST\BUILD\CMAKEFILES\42E29513628BB473C6D07F3B70B3B4EC\CREATE_PAGE_RU.H.RULE
+setlocal
+cd D:\FWE\host\build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+D:\Programs\CMake\bin\cmake.exe -E copy D:/FWE/host/views/wikies/_create_page_ru.csp D:/FWE/host/build/create_page_ru.csp
+if %errorlevel% neq 0 goto :cmEnd
+D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view create_page_ru.csp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
 ^D:\FWE\HOST\BUILD\CMAKEFILES\42E29513628BB473C6D07F3B70B3B4EC\WIKI_PAGE_RU.H.RULE
 setlocal
 cd D:\FWE\host\build
