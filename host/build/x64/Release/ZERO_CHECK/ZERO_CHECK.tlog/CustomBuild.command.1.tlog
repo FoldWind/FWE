@@ -1,0 +1,10 @@
+^D:\FWE\HOST\BUILD\CMAKEFILES\AC2C9B9E96A5EFDF4DD9507EFDEE6D8C\GENERATE.STAMP.RULE
+setlocal
+D:\Programs\CMake\bin\cmake.exe -SD:/FWE/host -BD:/FWE/host/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/FWE/host/build/services.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
