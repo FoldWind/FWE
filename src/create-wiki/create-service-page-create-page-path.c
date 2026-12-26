@@ -2,10 +2,9 @@
 #include <stdlib.h>
 #include <string.h>
 #include <windows.h>
-#include <locale.h>
 char* create_service_page_create_page_path(char *wiki_name, char *wiki_language)
 {
-    int command_create_directory_length = 300;
+    int command_create_directory_length = 150;
     char exe_path[MAX_PATH];
     char root[MAX_PATH];
     char dir_path[MAX_PATH];

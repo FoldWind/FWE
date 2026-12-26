@@ -1,5 +1,4 @@
 #include <stdio.h>
-#include <locale.h>
 void create_main_page(char* path_main_page_absolute)
 {
     FILE *main_page = fopen(path_main_page_absolute, "w");

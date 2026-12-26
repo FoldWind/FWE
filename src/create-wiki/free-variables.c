@@ -1,5 +1,4 @@
 #include <stdlib.h>
-#include <locale.h>
 void free_variables(char *wiki_name, char *wiki_language, char *path_template, char *path_main_page_absolute)
 {
     free(wiki_name);

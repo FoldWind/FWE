@@ -249,15 +249,15 @@ void WikiCtrl::createPage(const HttpRequestPtr& req, std::function<void(const Ht
         callback(unknownPath(lang_n));
         return;
     }
-    string page_title = req->getParameter("title");
-    string safe_page_title;
+    std::string page_title = req->getParameter("title");
+    std::string safe_page_title;
     for (size_t counter = 0; counter < page_title.size(); counter++)
     {
         if (allowedChar(page_title, counter))
         {
             safe_page_title += page_title[counter];
             unsigned char character = static_cast<unsigned char>(page_title[counter]);
-            if (character >= 0x80)
+            if (character >= 0x80 && counter + 1 < page_title.size())
             {
                 safe_page_title += page_title[++counter];
             }
@@ -277,14 +277,31 @@ void WikiCtrl::createPage(const HttpRequestPtr& req, std::function<void(const Ht
         callback(notFound(lang_n));
         return;
     }
-    fs::path page_file = wiki_dir / (utf8Path(safe_page_title).wstring() + L".html");
-    if (!fs::exists(page_file))
+    fs::path page_file = wiki_dir / utf8Path(safe_page_title + ".html");
+    if (fs::exists(page_file))
     {
-        ofstream file(page_file, std::ios::binary);
-        file << "<p>Страница \"" << safe_page_title << "\" создана. Наполните её контентом.</p>";
+        auto resp = HttpResponse::newHttpResponse();
+        resp->setStatusCode(k400BadRequest);
+        resp->setBody(tr(lang_n, "page_exists"));
+        callback(resp);
+        return;
+    }
+    fs::path exe = fs::current_path().parent_path() / "utils" / "create_page.exe";
+    std::string command = exe.string() + " \"" + wiki_n + "\" \"" + lang_n + "\" \"" + safe_page_title + "\"";
+    LOG_INFO << "WIKI " << wiki_n << " LANG " << lang_n << " PAGE " << safe_page_title;
+    LOG_INFO << "CMD " << command;
+    int ret = _wsystem(utf8ToWide(command).c_str());
+    if (ret != 0)
+    {
+        LOG_ERROR << "create_page.exe failed, code " << ret;
+        auto resp = HttpResponse::newHttpResponse();
+        resp->setStatusCode(k500InternalServerError);
+        resp->setBody(tr(lang_n, "create_page_failed"));
+        callback(resp);
+        return;
     }
     auto resp = HttpResponse::newHttpResponse();
     resp->setStatusCode(k302Found);
-    resp->addHeader("Location", "/wikies/" + lang_n + "/" + urlPart(wiki_n) + "/" + urlPart(safe_page_title));
+    resp->addHeader("Location", "/wikies/" + toUrl(lang_n) + "/" + toUrl(wiki_n) + "/" + toUrl(safe_page_title));
     callback(resp);
 }

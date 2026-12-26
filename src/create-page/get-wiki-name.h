@@ -1,0 +1,1 @@
+char *get_wiki_name(int argc, char *argv[]);

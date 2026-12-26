@@ -1,0 +1,1 @@
+char *get_wiki_language(int argc, char *argv[]);
