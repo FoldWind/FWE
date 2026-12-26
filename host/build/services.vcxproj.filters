@@ -4,13 +4,13 @@
     <ClCompile Include="D:\FWE\host\main.cc">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\FWE\host\build\Sozdat_viki.cc">
+    <ClCompile Include="D:\FWE\host\build\create_wiki.cc">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\FWE\host\build\create_page_ru.cc">
+    <ClCompile Include="D:\FWE\host\build\create_page.cc">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="D:\FWE\host\build\wiki_page_ru.cc">
+    <ClCompile Include="D:\FWE\host\build\wiki_page.cc">
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="D:\FWE\host\controllers\WikiCtrl.cc">
@@ -18,13 +18,13 @@
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <CustomBuild Include="D:\FWE\host\build\CMakeFiles\42e29513628bb473c6d07f3b70b3b4ec\Sozdat_viki.h.rule">
+    <CustomBuild Include="D:\FWE\host\build\CMakeFiles\42e29513628bb473c6d07f3b70b3b4ec\create_wiki.h.rule">
       <Filter>CMake Rules</Filter>
     </CustomBuild>
-    <CustomBuild Include="D:\FWE\host\build\CMakeFiles\42e29513628bb473c6d07f3b70b3b4ec\create_page_ru.h.rule">
+    <CustomBuild Include="D:\FWE\host\build\CMakeFiles\42e29513628bb473c6d07f3b70b3b4ec\create_page.h.rule">
       <Filter>CMake Rules</Filter>
     </CustomBuild>
-    <CustomBuild Include="D:\FWE\host\build\CMakeFiles\42e29513628bb473c6d07f3b70b3b4ec\wiki_page_ru.h.rule">
+    <CustomBuild Include="D:\FWE\host\build\CMakeFiles\42e29513628bb473c6d07f3b70b3b4ec\wiki_page.h.rule">
       <Filter>CMake Rules</Filter>
     </CustomBuild>
     <CustomBuild Include="D:\FWE\host\CMakeLists.txt" />

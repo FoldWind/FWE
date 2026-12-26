@@ -1,12 +1,12 @@
-^D:\FWE\HOST\BUILD\CMAKEFILES\42E29513628BB473C6D07F3B70B3B4EC\SOZDAT_VIKI.H.RULE
+^D:\FWE\HOST\BUILD\CMAKEFILES\42E29513628BB473C6D07F3B70B3B4EC\CREATE_WIKI.H.RULE
 setlocal
 cd D:\FWE\host\build
 if %errorlevel% neq 0 goto :cmEnd
 D:
 if %errorlevel% neq 0 goto :cmEnd
-D:\Programs\CMake\bin\cmake.exe -E copy "D:/FWE/host/views/tools/ru/Создать вики.csp" D:/FWE/host/build/Sozdat_viki.csp
+D:\Programs\CMake\bin\cmake.exe -E copy D:/FWE/host/views/tools/create_wiki.csp D:/FWE/host/build/create_wiki.csp
 if %errorlevel% neq 0 goto :cmEnd
-D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view Sozdat_viki.csp
+D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view create_wiki.csp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
@@ -14,15 +14,15 @@ endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd
-^D:\FWE\HOST\BUILD\CMAKEFILES\42E29513628BB473C6D07F3B70B3B4EC\CREATE_PAGE_RU.H.RULE
+^D:\FWE\HOST\BUILD\CMAKEFILES\42E29513628BB473C6D07F3B70B3B4EC\CREATE_PAGE.H.RULE
 setlocal
 cd D:\FWE\host\build
 if %errorlevel% neq 0 goto :cmEnd
 D:
 if %errorlevel% neq 0 goto :cmEnd
-D:\Programs\CMake\bin\cmake.exe -E copy D:/FWE/host/views/wikies/_create_page_ru.csp D:/FWE/host/build/create_page_ru.csp
+D:\Programs\CMake\bin\cmake.exe -E copy D:/FWE/host/views/wikies/create_page.csp D:/FWE/host/build/create_page.csp
 if %errorlevel% neq 0 goto :cmEnd
-D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view create_page_ru.csp
+D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view create_page.csp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
@@ -30,15 +30,15 @@ endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd
-^D:\FWE\HOST\BUILD\CMAKEFILES\42E29513628BB473C6D07F3B70B3B4EC\WIKI_PAGE_RU.H.RULE
+^D:\FWE\HOST\BUILD\CMAKEFILES\42E29513628BB473C6D07F3B70B3B4EC\WIKI_PAGE.H.RULE
 setlocal
 cd D:\FWE\host\build
 if %errorlevel% neq 0 goto :cmEnd
 D:
 if %errorlevel% neq 0 goto :cmEnd
-D:\Programs\CMake\bin\cmake.exe -E copy D:/FWE/host/views/wikies/_wiki_page_ru.csp D:/FWE/host/build/wiki_page_ru.csp
+D:\Programs\CMake\bin\cmake.exe -E copy D:/FWE/host/views/wikies/wiki_page.csp D:/FWE/host/build/wiki_page.csp
 if %errorlevel% neq 0 goto :cmEnd
-D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view wiki_page_ru.csp
+D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view wiki_page.csp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone

@@ -1,0 +1,1 @@
+void create_service_page_create_page(char* path_service_page_create_page_absolute);

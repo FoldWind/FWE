@@ -2,10 +2,10 @@
 #pragma once
 #include <drogon/DrTemplate.h>
 
-class wiki_page_ru : public drogon::DrTemplate<wiki_page_ru>
+class create_wiki : public drogon::DrTemplate<create_wiki>
 {
 public:
-	wiki_page_ru(){};
-	virtual ~wiki_page_ru(){};
+	create_wiki(){};
+	virtual ~create_wiki(){};
 	virtual std::string genText(const drogon::DrTemplateData &) override;
 };

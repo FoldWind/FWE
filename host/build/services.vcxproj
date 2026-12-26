@@ -364,16 +364,16 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
     </ProjectReference>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <CustomBuild Include="D:\FWE\host\build\CMakeFiles\42e29513628bb473c6d07f3b70b3b4ec\Sozdat_viki.h.rule">
-      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Generating Sozdat_viki.h, Sozdat_viki.cc</Message>
+    <CustomBuild Include="D:\FWE\host\build\CMakeFiles\42e29513628bb473c6d07f3b70b3b4ec\create_wiki.h.rule">
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Generating create_wiki.h, create_wiki.cc</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
 cd D:\FWE\host\build
 if %errorlevel% neq 0 goto :cmEnd
 D:
 if %errorlevel% neq 0 goto :cmEnd
-D:\Programs\CMake\bin\cmake.exe -E copy "D:/FWE/host/views/tools/ru/Создать вики.csp" D:/FWE/host/build/Sozdat_viki.csp
+D:\Programs\CMake\bin\cmake.exe -E copy D:/FWE/host/views/tools/create_wiki.csp D:/FWE/host/build/create_wiki.csp
 if %errorlevel% neq 0 goto :cmEnd
-D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view Sozdat_viki.csp
+D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view create_wiki.csp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -381,18 +381,18 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\FWE\host\views\tools\ru\Создать вики.csp;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\FWE\host\build\Sozdat_viki.h;D:\FWE\host\build\Sozdat_viki.cc</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\FWE\host\views\tools\create_wiki.csp;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\FWE\host\build\create_wiki.h;D:\FWE\host\build\create_wiki.cc</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
-      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Generating Sozdat_viki.h, Sozdat_viki.cc</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Generating create_wiki.h, create_wiki.cc</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
 cd D:\FWE\host\build
 if %errorlevel% neq 0 goto :cmEnd
 D:
 if %errorlevel% neq 0 goto :cmEnd
-D:\Programs\CMake\bin\cmake.exe -E copy "D:/FWE/host/views/tools/ru/Создать вики.csp" D:/FWE/host/build/Sozdat_viki.csp
+D:\Programs\CMake\bin\cmake.exe -E copy D:/FWE/host/views/tools/create_wiki.csp D:/FWE/host/build/create_wiki.csp
 if %errorlevel% neq 0 goto :cmEnd
-D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view Sozdat_viki.csp
+D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view create_wiki.csp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -400,18 +400,18 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\FWE\host\views\tools\ru\Создать вики.csp;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\FWE\host\build\Sozdat_viki.h;D:\FWE\host\build\Sozdat_viki.cc</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\FWE\host\views\tools\create_wiki.csp;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\FWE\host\build\create_wiki.h;D:\FWE\host\build\create_wiki.cc</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
-      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Generating Sozdat_viki.h, Sozdat_viki.cc</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Generating create_wiki.h, create_wiki.cc</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
 cd D:\FWE\host\build
 if %errorlevel% neq 0 goto :cmEnd
 D:
 if %errorlevel% neq 0 goto :cmEnd
-D:\Programs\CMake\bin\cmake.exe -E copy "D:/FWE/host/views/tools/ru/Создать вики.csp" D:/FWE/host/build/Sozdat_viki.csp
+D:\Programs\CMake\bin\cmake.exe -E copy D:/FWE/host/views/tools/create_wiki.csp D:/FWE/host/build/create_wiki.csp
 if %errorlevel% neq 0 goto :cmEnd
-D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view Sozdat_viki.csp
+D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view create_wiki.csp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -419,18 +419,18 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\FWE\host\views\tools\ru\Создать вики.csp;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\FWE\host\build\Sozdat_viki.h;D:\FWE\host\build\Sozdat_viki.cc</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\FWE\host\views\tools\create_wiki.csp;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\FWE\host\build\create_wiki.h;D:\FWE\host\build\create_wiki.cc</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
-      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Generating Sozdat_viki.h, Sozdat_viki.cc</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Generating create_wiki.h, create_wiki.cc</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
 cd D:\FWE\host\build
 if %errorlevel% neq 0 goto :cmEnd
 D:
 if %errorlevel% neq 0 goto :cmEnd
-D:\Programs\CMake\bin\cmake.exe -E copy "D:/FWE/host/views/tools/ru/Создать вики.csp" D:/FWE/host/build/Sozdat_viki.csp
+D:\Programs\CMake\bin\cmake.exe -E copy D:/FWE/host/views/tools/create_wiki.csp D:/FWE/host/build/create_wiki.csp
 if %errorlevel% neq 0 goto :cmEnd
-D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view Sozdat_viki.csp
+D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view create_wiki.csp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -438,22 +438,22 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\FWE\host\views\tools\ru\Создать вики.csp;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\FWE\host\build\Sozdat_viki.h;D:\FWE\host\build\Sozdat_viki.cc</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\FWE\host\views\tools\create_wiki.csp;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\FWE\host\build\create_wiki.h;D:\FWE\host\build\create_wiki.cc</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
     </CustomBuild>
   </ItemGroup>
   <ItemGroup>
-    <CustomBuild Include="D:\FWE\host\build\CMakeFiles\42e29513628bb473c6d07f3b70b3b4ec\create_page_ru.h.rule">
-      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Generating create_page_ru.h, create_page_ru.cc</Message>
+    <CustomBuild Include="D:\FWE\host\build\CMakeFiles\42e29513628bb473c6d07f3b70b3b4ec\create_page.h.rule">
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Generating create_page.h, create_page.cc</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
 cd D:\FWE\host\build
 if %errorlevel% neq 0 goto :cmEnd
 D:
 if %errorlevel% neq 0 goto :cmEnd
-D:\Programs\CMake\bin\cmake.exe -E copy D:/FWE/host/views/wikies/_create_page_ru.csp D:/FWE/host/build/create_page_ru.csp
+D:\Programs\CMake\bin\cmake.exe -E copy D:/FWE/host/views/wikies/create_page.csp D:/FWE/host/build/create_page.csp
 if %errorlevel% neq 0 goto :cmEnd
-D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view create_page_ru.csp
+D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view create_page.csp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -461,18 +461,18 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\FWE\host\views\wikies\_create_page_ru.csp;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\FWE\host\build\create_page_ru.h;D:\FWE\host\build\create_page_ru.cc</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\FWE\host\views\wikies\create_page.csp;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\FWE\host\build\create_page.h;D:\FWE\host\build\create_page.cc</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
-      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Generating create_page_ru.h, create_page_ru.cc</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Generating create_page.h, create_page.cc</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
 cd D:\FWE\host\build
 if %errorlevel% neq 0 goto :cmEnd
 D:
 if %errorlevel% neq 0 goto :cmEnd
-D:\Programs\CMake\bin\cmake.exe -E copy D:/FWE/host/views/wikies/_create_page_ru.csp D:/FWE/host/build/create_page_ru.csp
+D:\Programs\CMake\bin\cmake.exe -E copy D:/FWE/host/views/wikies/create_page.csp D:/FWE/host/build/create_page.csp
 if %errorlevel% neq 0 goto :cmEnd
-D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view create_page_ru.csp
+D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view create_page.csp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -480,18 +480,18 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\FWE\host\views\wikies\_create_page_ru.csp;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\FWE\host\build\create_page_ru.h;D:\FWE\host\build\create_page_ru.cc</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\FWE\host\views\wikies\create_page.csp;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\FWE\host\build\create_page.h;D:\FWE\host\build\create_page.cc</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
-      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Generating create_page_ru.h, create_page_ru.cc</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Generating create_page.h, create_page.cc</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
 cd D:\FWE\host\build
 if %errorlevel% neq 0 goto :cmEnd
 D:
 if %errorlevel% neq 0 goto :cmEnd
-D:\Programs\CMake\bin\cmake.exe -E copy D:/FWE/host/views/wikies/_create_page_ru.csp D:/FWE/host/build/create_page_ru.csp
+D:\Programs\CMake\bin\cmake.exe -E copy D:/FWE/host/views/wikies/create_page.csp D:/FWE/host/build/create_page.csp
 if %errorlevel% neq 0 goto :cmEnd
-D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view create_page_ru.csp
+D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view create_page.csp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -499,18 +499,18 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\FWE\host\views\wikies\_create_page_ru.csp;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\FWE\host\build\create_page_ru.h;D:\FWE\host\build\create_page_ru.cc</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\FWE\host\views\wikies\create_page.csp;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\FWE\host\build\create_page.h;D:\FWE\host\build\create_page.cc</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
-      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Generating create_page_ru.h, create_page_ru.cc</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Generating create_page.h, create_page.cc</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
 cd D:\FWE\host\build
 if %errorlevel% neq 0 goto :cmEnd
 D:
 if %errorlevel% neq 0 goto :cmEnd
-D:\Programs\CMake\bin\cmake.exe -E copy D:/FWE/host/views/wikies/_create_page_ru.csp D:/FWE/host/build/create_page_ru.csp
+D:\Programs\CMake\bin\cmake.exe -E copy D:/FWE/host/views/wikies/create_page.csp D:/FWE/host/build/create_page.csp
 if %errorlevel% neq 0 goto :cmEnd
-D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view create_page_ru.csp
+D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view create_page.csp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -518,22 +518,22 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\FWE\host\views\wikies\_create_page_ru.csp;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\FWE\host\build\create_page_ru.h;D:\FWE\host\build\create_page_ru.cc</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\FWE\host\views\wikies\create_page.csp;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\FWE\host\build\create_page.h;D:\FWE\host\build\create_page.cc</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
     </CustomBuild>
   </ItemGroup>
   <ItemGroup>
-    <CustomBuild Include="D:\FWE\host\build\CMakeFiles\42e29513628bb473c6d07f3b70b3b4ec\wiki_page_ru.h.rule">
-      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Generating wiki_page_ru.h, wiki_page_ru.cc</Message>
+    <CustomBuild Include="D:\FWE\host\build\CMakeFiles\42e29513628bb473c6d07f3b70b3b4ec\wiki_page.h.rule">
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Generating wiki_page.h, wiki_page.cc</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
 cd D:\FWE\host\build
 if %errorlevel% neq 0 goto :cmEnd
 D:
 if %errorlevel% neq 0 goto :cmEnd
-D:\Programs\CMake\bin\cmake.exe -E copy D:/FWE/host/views/wikies/_wiki_page_ru.csp D:/FWE/host/build/wiki_page_ru.csp
+D:\Programs\CMake\bin\cmake.exe -E copy D:/FWE/host/views/wikies/wiki_page.csp D:/FWE/host/build/wiki_page.csp
 if %errorlevel% neq 0 goto :cmEnd
-D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view wiki_page_ru.csp
+D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view wiki_page.csp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -541,18 +541,18 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\FWE\host\views\wikies\_wiki_page_ru.csp;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\FWE\host\build\wiki_page_ru.h;D:\FWE\host\build\wiki_page_ru.cc</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\FWE\host\views\wikies\wiki_page.csp;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\FWE\host\build\wiki_page.h;D:\FWE\host\build\wiki_page.cc</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
-      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Generating wiki_page_ru.h, wiki_page_ru.cc</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Generating wiki_page.h, wiki_page.cc</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
 cd D:\FWE\host\build
 if %errorlevel% neq 0 goto :cmEnd
 D:
 if %errorlevel% neq 0 goto :cmEnd
-D:\Programs\CMake\bin\cmake.exe -E copy D:/FWE/host/views/wikies/_wiki_page_ru.csp D:/FWE/host/build/wiki_page_ru.csp
+D:\Programs\CMake\bin\cmake.exe -E copy D:/FWE/host/views/wikies/wiki_page.csp D:/FWE/host/build/wiki_page.csp
 if %errorlevel% neq 0 goto :cmEnd
-D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view wiki_page_ru.csp
+D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view wiki_page.csp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -560,18 +560,18 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\FWE\host\views\wikies\_wiki_page_ru.csp;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\FWE\host\build\wiki_page_ru.h;D:\FWE\host\build\wiki_page_ru.cc</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\FWE\host\views\wikies\wiki_page.csp;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\FWE\host\build\wiki_page.h;D:\FWE\host\build\wiki_page.cc</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
-      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Generating wiki_page_ru.h, wiki_page_ru.cc</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Generating wiki_page.h, wiki_page.cc</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
 cd D:\FWE\host\build
 if %errorlevel% neq 0 goto :cmEnd
 D:
 if %errorlevel% neq 0 goto :cmEnd
-D:\Programs\CMake\bin\cmake.exe -E copy D:/FWE/host/views/wikies/_wiki_page_ru.csp D:/FWE/host/build/wiki_page_ru.csp
+D:\Programs\CMake\bin\cmake.exe -E copy D:/FWE/host/views/wikies/wiki_page.csp D:/FWE/host/build/wiki_page.csp
 if %errorlevel% neq 0 goto :cmEnd
-D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view wiki_page_ru.csp
+D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view wiki_page.csp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -579,18 +579,18 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\FWE\host\views\wikies\_wiki_page_ru.csp;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\FWE\host\build\wiki_page_ru.h;D:\FWE\host\build\wiki_page_ru.cc</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\FWE\host\views\wikies\wiki_page.csp;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\FWE\host\build\wiki_page.h;D:\FWE\host\build\wiki_page.cc</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
-      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Generating wiki_page_ru.h, wiki_page_ru.cc</Message>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Generating wiki_page.h, wiki_page.cc</Message>
       <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
 cd D:\FWE\host\build
 if %errorlevel% neq 0 goto :cmEnd
 D:
 if %errorlevel% neq 0 goto :cmEnd
-D:\Programs\CMake\bin\cmake.exe -E copy D:/FWE/host/views/wikies/_wiki_page_ru.csp D:/FWE/host/build/wiki_page_ru.csp
+D:\Programs\CMake\bin\cmake.exe -E copy D:/FWE/host/views/wikies/wiki_page.csp D:/FWE/host/build/wiki_page.csp
 if %errorlevel% neq 0 goto :cmEnd
-D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view wiki_page_ru.csp
+D:\vcpkg\installed\x64-windows\tools\drogon\drogon_ctl.exe create view wiki_page.csp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
@@ -598,8 +598,8 @@ endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
 exit /b %1
 :cmDone
 if %errorlevel% neq 0 goto :VCEnd</Command>
-      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\FWE\host\views\wikies\_wiki_page_ru.csp;%(AdditionalInputs)</AdditionalInputs>
-      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\FWE\host\build\wiki_page_ru.h;D:\FWE\host\build\wiki_page_ru.cc</Outputs>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\FWE\host\views\wikies\wiki_page.csp;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\FWE\host\build\wiki_page.h;D:\FWE\host\build\wiki_page.cc</Outputs>
       <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
     </CustomBuild>
   </ItemGroup>
@@ -662,9 +662,9 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="D:\FWE\host\main.cc" />
-    <ClCompile Include="D:\FWE\host\build\Sozdat_viki.cc" />
-    <ClCompile Include="D:\FWE\host\build\create_page_ru.cc" />
-    <ClCompile Include="D:\FWE\host\build\wiki_page_ru.cc" />
+    <ClCompile Include="D:\FWE\host\build\create_wiki.cc" />
+    <ClCompile Include="D:\FWE\host\build\create_page.cc" />
+    <ClCompile Include="D:\FWE\host\build\wiki_page.cc" />
     <ClCompile Include="D:\FWE\host\controllers\WikiCtrl.cc" />
   </ItemGroup>
   <ItemGroup />

@@ -1,5 +1,5 @@
 D:\FWE\host\main.cc;D:\FWE\host\build\services.dir\Release\main.obj
-D:\FWE\host\build\Sozdat_viki.cc;D:\FWE\host\build\services.dir\Release\Sozdat_viki.obj
-D:\FWE\host\build\create_page_ru.cc;D:\FWE\host\build\services.dir\Release\create_page_ru.obj
-D:\FWE\host\build\wiki_page_ru.cc;D:\FWE\host\build\services.dir\Release\wiki_page_ru.obj
+D:\FWE\host\build\create_wiki.cc;D:\FWE\host\build\services.dir\Release\create_wiki.obj
+D:\FWE\host\build\create_page.cc;D:\FWE\host\build\services.dir\Release\create_page.obj
+D:\FWE\host\build\wiki_page.cc;D:\FWE\host\build\services.dir\Release\wiki_page.obj
 D:\FWE\host\controllers\WikiCtrl.cc;D:\FWE\host\build\services.dir\Release\WikiCtrl.obj

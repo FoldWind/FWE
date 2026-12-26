@@ -1,25 +1,25 @@
 <!DOCTYPE html>
-<html lang = "ru">
+<html lang = "[[lang]]">
 <head>
     <meta charset = "UTF-8">
     <meta name = "viewport" content = "width = device-width, initial-scale = 1.0">
     <title>
-        Создать вики
+        [[nav_create_wiki]]
     </title>
 </head>
 <body>
-    <form method = "post" action = "/tools/ru/Создать вики/submit">
-    <input type = "text" name = "title" placeholder = "Название вики" required>
+    <form method = "post" action = "/tools/[[lang]]/[[nav_create_wiki_url]]/submit">
+    <input type = "text" name = "title" placeholder = "[[form_wiki_title]]" required>
     <select name = "language" required>
         <option value = "" disabled selected>
-            Язык вики
+            [[form_language]]
         </option>
         <option value = "ru">
             Русский
         </option>
     </select>
     <button type = "submit">
-        Создать вики
+        [[nav_create_wiki]]
     </button>
     </form>
 </body>

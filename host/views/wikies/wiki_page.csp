@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang = "ru">
+<html lang = "[[lang]]">
 <head>
     <meta charset = "UTF-8">
     <title>
@@ -9,11 +9,11 @@
 <body>
     <header>
         <nav>
-            <a href = "/tools/ru/Создать вики">
-                Создать вики
+            <a href = "/tools/[[lang]]/[[nav_create_wiki_url]]">
+                [[nav_create_wiki]]
             </a>
-            <a href = "/wikies/[[lang]]/[[wiki_name]]/Служебная/Создать страницу">
-                Создать страницу
+            <a href = "/wikies/[[lang]]/[[wiki_url]]/[[service_page_create_page_url]]/[[nav_create_page_url]]">
+                [[nav_create_page]]
             </a>
         </nav>
     </header>

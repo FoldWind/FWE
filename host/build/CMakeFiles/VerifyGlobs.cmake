@@ -41,9 +41,9 @@ endif()
 # SCP_LIST at CMakeLists.txt:58 (file)
 file(GLOB_RECURSE NEW_GLOB LIST_DIRECTORIES false "D:/FWE/host/views/*.csp")
 set(OLD_GLOB
-  "D:/FWE/host/views/tools/ru/Создать вики.csp"
-  "D:/FWE/host/views/wikies/_create_page_ru.csp"
-  "D:/FWE/host/views/wikies/_wiki_page_ru.csp"
+  "D:/FWE/host/views/tools/create_wiki.csp"
+  "D:/FWE/host/views/wikies/create_page.csp"
+  "D:/FWE/host/views/wikies/wiki_page.csp"
   )
 if(NOT "${NEW_GLOB}" STREQUAL "${OLD_GLOB}")
   message("-- GLOB mismatch!")
