@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang = "[[lang]]">
+<html lang = "[[language]]">
 <head>
     <meta charset = "UTF-8">
     <meta name = "viewport" content = "width = device-width, initial-scale = 1.0">
@@ -8,7 +8,7 @@
     </title>
 </head>
 <body>
-    <form method = "post" action = "/tools/[[lang]]/[[nav_create_wiki_url]]/submit">
+    <form method = "post" action = "/tools/[[language]]/[[nav_create_wiki_url]]/submit">
     <input type = "text" name = "title" placeholder = "[[form_wiki_title]]" required>
     <select name = "language" required>
         <option value = "" disabled selected>

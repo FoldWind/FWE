@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang = "[[lang]]">
+<html lang = "[[language]]">
 <head>
     <meta charset = "UTF-8">
     <title>
@@ -9,10 +9,10 @@
 <body>
     <header>
         <nav>
-            <a href = "/tools/[[lang]]/[[nav_create_wiki_url]]">
+            <a href = "/tools/[[language]]/[[nav_create_wiki_url]]">
                 [[nav_create_wiki]]
             </a>
-            <a href = "/wikies/[[lang]]/[[wiki_url]]/[[service_page_create_page_url]]/[[nav_create_page_url]]">
+            <a href = "/wikies/[[language]]/[[wiki_url]]/[[service_page_create_page_url]]/[[nav_create_page_url]]">
                 [[nav_create_page]]
             </a>
         </nav>

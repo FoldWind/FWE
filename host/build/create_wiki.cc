@@ -22,7 +22,7 @@ std::string create_wiki::genText(const DrTemplateData &create_wiki_view_data)
 	create_wiki_tmp_stream << "<!DOCTYPE html>\n";
 	create_wiki_tmp_stream << "<html lang = \"";
 	{
-		auto &val = create_wiki_view_data["lang"];
+		auto &val = create_wiki_view_data["language"];
 		if (val.type() == typeid(const char *)) {
 			create_wiki_tmp_stream<<*(std::any_cast<const char *>(&val));
 		} else if (val.type() == typeid(std::string) || val.type() == typeid(const std::string)) {
@@ -49,7 +49,7 @@ std::string create_wiki::genText(const DrTemplateData &create_wiki_view_data)
 	create_wiki_tmp_stream << "<body>\n";
 	create_wiki_tmp_stream << "    <form method = \"post\" action = \"/tools/";
 	{
-		auto &val = create_wiki_view_data["lang"];
+		auto &val = create_wiki_view_data["language"];
 		if (val.type() == typeid(const char *)) {
 			create_wiki_tmp_stream<<*(std::any_cast<const char *>(&val));
 		} else if (val.type() == typeid(std::string) || val.type() == typeid(const std::string)) {
