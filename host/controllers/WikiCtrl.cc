@@ -67,7 +67,9 @@ static const map<string, string>& labels()
         { "form_language", "Язык вики" },
         { "service_page_create_page", "Служебная" },
         { "invalid_title", "Укажите корректное название страницы." },
-        { "create_page", "Данная страница не существует. Вы можете создать её!"},
+        { "create_page", "Данная страница не существует. Вы можете " },
+        { "create_wiki", "Данная вики не существует. Вы можете " },
+        { "create_link", "создать её" },
         { "add_content", "Данная страница пустая." },
         { "wiki", " вики" },
     };
@@ -90,7 +92,7 @@ static void insertLabels(HttpViewData& data, const string& lang)
 }
 static bool isServicePath(const string& lang, const string& seg1, const string& seg2)
 {
-        return toDisplay(seg1) == tr(lang, "service_page_create_page") && toDisplay(seg2) == tr(lang, "nav_create_page");
+    return toDisplay(seg1) == tr(lang, "service_page_create_page") && toDisplay(seg2) == tr(lang, "nav_create_page");
 }
 static bool isBlank(const string& s)
 {
@@ -98,13 +100,6 @@ static bool isBlank(const string& s)
         if (!isspace(c))
             return false;
     return true;
-}
-static auto notFound(const string& lang)
-{
-    auto resp = HttpResponse::newHttpResponse();
-    resp->setStatusCode(k404NotFound);
-    resp->setBody(tr(lang, "wiki_not_found"));
-    return resp;
 }
 void WikiCtrl::getPage(const HttpRequestPtr& req, function<void(const HttpResponsePtr&)>&& callback, const string& lang, const string& wiki_name, const string& page_name)
 {
@@ -115,7 +110,15 @@ void WikiCtrl::getPage(const HttpRequestPtr& req, function<void(const HttpRespon
     fs::path content_file = wiki_dir / (utf8Path(page_n).wstring() + L".html");
     if (!fs::exists(wiki_dir))
     {
-        callback(notFound(lang_n));
+        HttpViewData data;
+        insertLabels(data, lang_n);
+        data.insert("lang", lang_n);
+        data.insert("wiki_url", toUrl(wiki_n));
+        data.insert("title", page_n);
+        string href = "/tools/" + toUrl(lang) + "/" + toUrl(tr(lang, "nav_create_wiki"));
+        string content = "<p>" + tr(lang_n, "create_wiki") + "<a href = \"" + href + "\">" + tr(lang_n, "create_link") + "</a>" + "!" + "</p>";
+        data.insert("!content", content);
+        callback(HttpResponse::newHttpViewResponse("wiki_page", data));
         return;
     }
     if (!fs::exists(content_file))
@@ -125,7 +128,8 @@ void WikiCtrl::getPage(const HttpRequestPtr& req, function<void(const HttpRespon
         data.insert("lang", lang_n);
         data.insert("wiki_url", toUrl(wiki_n));
         data.insert("title", page_n);
-        string content = "<p>" + tr(lang_n, "create_page") + "</p>";
+        string href = "/wikies/" + toUrl(lang) + "/" + toUrl(wiki_n) + "/" + toUrl(tr(lang, "service_page_create_page")) + "/" + toUrl(tr(lang, "nav_create_page"));
+        string content = "<p>" + tr(lang_n, "create_page") + "<a href = \"" + href + "\">" + tr(lang_n, "create_link") + "</a>" + "!" + "</p>";
         data.insert("!content", content);
         callback(HttpResponse::newHttpViewResponse("wiki_page", data));
         return;
@@ -293,7 +297,14 @@ void WikiCtrl::createPage(const HttpRequestPtr& req, function<void(const HttpRes
     fs::path wiki_dir = utf8Path("views/wikies/") / utf8Path(lang_n) / utf8Path(wiki_n);
     if (!fs::exists(wiki_dir))
     {
-        callback(notFound(lang_n));
+        HttpViewData data;
+        insertLabels(data, lang_n);
+        data.insert("lang", lang_n);
+        data.insert("wiki_url", toUrl(wiki_n));
+        string href = "/tools/" + toUrl(lang) + "/" + toUrl(tr(lang, "nav_create_wiki"));
+        string content = "<p>" + tr(lang_n, "create_wiki") + "<a href = \"" + href + "\">" + tr(lang_n, "create_link") + "</a>" + "!" + "</p>";
+        data.insert("!content", content);
+        callback(HttpResponse::newHttpViewResponse("wiki_page", data));
         return;
     }
     fs::path page_file = wiki_dir / utf8Path(safe_page_title + ".html");
