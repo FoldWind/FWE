@@ -67,6 +67,8 @@ static const std::map<std::string, std::string>& labels()
         { "form_language", "Язык вики" },
         { "service_page_create_page", "Служебная" },
         { "invalid_title", "Укажите корректное название страницы." },
+        { "add_content", "Данная страница не существует. Вы можете создать её!"},
+        { "wiki", " вики" },
     };
     return ru;
 }
@@ -115,7 +117,8 @@ void WikiCtrl::getPage(const HttpRequestPtr& req, std::function<void(const HttpR
         data.insert("lang", lang_n);
         data.insert("wiki_url", toUrl(wiki_n));
         data.insert("title", page_n);
-        data.insert("content", "<p>" + tr(lang_n, "page_not_found") + " <a href=\"/wikies/" + lang_n + "/" + urlPart(wiki_n) + "/" + urlPart(tr(lang_n, "service_page_create_page")) + "/" + urlPart(tr(lang_n, "nav_create_page")) + "\">" + tr(lang_n, "nav_create_page") + "</a>.</p>");
+        std::string create_link = "/wikies/" + toUrl(lang_n) + "/" + toUrl(wiki_n) + "/" + toUrl(tr(lang_n, "service_page_create_page")) + "/" + toUrl(tr(lang_n, "nav_create_page"));
+        data.insert("content", "<p>" + tr(lang_n, "add_content") + " <a href=\"" + create_link + "\">" + tr(lang_n, "nav_create_page") + "</a></p>");
         callback(HttpResponse::newHttpViewResponse("wiki_page", data));
         return;
     }
@@ -223,7 +226,8 @@ void WikiCtrl::createWiki(const HttpRequestPtr& req, std::function<void(const Ht
     _wsystem(utf8ToWide(command).c_str());
     auto resp = HttpResponse::newHttpResponse();
     resp->setStatusCode(k302Found);
-    resp->addHeader("Location", "/tools/" + lang_n + "/" + toUrl(tr(lang_n, "nav_create_wiki")));
+    std::string full_wiki_name = safe_wiki_name + tr(lang_n, "wiki");
+    resp->addHeader("Location", "/wikies/" + toUrl(lang_n) + "/" + toUrl(full_wiki_name) + "/" + toUrl(full_wiki_name));
     callback(resp);
 }
 void WikiCtrl::getCreateSpecialPageCreatePage(const HttpRequestPtr& req, std::function<void(const HttpResponsePtr&)>&& callback, const std::string& lang, const std::string& wiki_name, const std::string& service_page, const std::string& create_page_page)
