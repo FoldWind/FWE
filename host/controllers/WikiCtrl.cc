@@ -7,10 +7,10 @@
 #include <map>
 #include <windows.h>
 using namespace std;
-namespace fs = std::filesystem;
-static std::string normalizeName(std::string s)
+namespace fs = filesystem;
+static string normalizeName(string s)
 {
-    if (s.find('%') != std::string::npos)
+    if (s.find('%') != string::npos)
     {
         s = drogon::utils::urlDecode(s);
     }
@@ -46,17 +46,17 @@ static string urlPart(const string& s)
 {
     return drogon::utils::urlEncode(normalizeName(s));
 }
-static std::string toDisplay(std::string s)
+static string toDisplay(string s)
 {
-    return normalizeName(std::move(s));
+    return normalizeName(move(s));
 }
-static std::string toUrl(const std::string& s)
+static string toUrl(const string& s)
 {
     return drogon::utils::urlEncode(normalizeName(s));
 }
-static const std::map<std::string, std::string>& labels()
+static const map<string, string>& labels()
 {
-    static const std::map<std::string, std::string> ru = {
+    static const map<string, string> ru = {
         { "nav_create_wiki", "Создать вики" },
         { "nav_create_page", "Создать страницу" },
         { "page_not_found", "Страница не найдена." },
@@ -67,18 +67,19 @@ static const std::map<std::string, std::string>& labels()
         { "form_language", "Язык вики" },
         { "service_page_create_page", "Служебная" },
         { "invalid_title", "Укажите корректное название страницы." },
-        { "add_content", "Данная страница не существует. Вы можете создать её!"},
+        { "create_page", "Данная страница не существует. Вы можете создать её!"},
+        { "add_content", "Данная страница пустая." },
         { "wiki", " вики" },
     };
     return ru;
 }
-static std::string tr(const std::string& lang, const std::string& key)
+static string tr(const string& lang, const string& key)
 {
     (void)lang;
     auto it = labels().find(key);
     return it != labels().end() ? it->second : key;
 }
-static void insertLabels(HttpViewData& data, const std::string& lang)
+static void insertLabels(HttpViewData& data, const string& lang)
 {
     for (const auto& [key, value] : labels())
     {
@@ -87,9 +88,16 @@ static void insertLabels(HttpViewData& data, const std::string& lang)
         data.insert(key + "_url", toUrl(value));
     }
 }
-static bool isServicePath(const std::string& lang, const std::string& seg1, const std::string& seg2)
+static bool isServicePath(const string& lang, const string& seg1, const string& seg2)
 {
         return toDisplay(seg1) == tr(lang, "service_page_create_page") && toDisplay(seg2) == tr(lang, "nav_create_page");
+}
+static bool isBlank(const string& s)
+{
+    for (unsigned char c : s)
+        if (!isspace(c))
+            return false;
+    return true;
 }
 static auto notFound(const string& lang)
 {
@@ -98,11 +106,11 @@ static auto notFound(const string& lang)
     resp->setBody(tr(lang, "wiki_not_found"));
     return resp;
 }
-void WikiCtrl::getPage(const HttpRequestPtr& req, std::function<void(const HttpResponsePtr&)>&& callback, const std::string& lang, const std::string& wiki_name, const std::string& page_name)
+void WikiCtrl::getPage(const HttpRequestPtr& req, function<void(const HttpResponsePtr&)>&& callback, const string& lang, const string& wiki_name, const string& page_name)
 {
-    std::string lang_n = normalizeName(lang);
-    std::string wiki_n = normalizeName(wiki_name);
-    std::string page_n = normalizeName(page_name);
+    string lang_n = normalizeName(lang);
+    string wiki_n = normalizeName(wiki_name);
+    string page_n = normalizeName(page_name);
     fs::path wiki_dir = utf8Path("views/wikies/") / utf8Path(lang_n) / utf8Path(wiki_n);
     fs::path content_file = wiki_dir / (utf8Path(page_n).wstring() + L".html");
     if (!fs::exists(wiki_dir))
@@ -117,8 +125,8 @@ void WikiCtrl::getPage(const HttpRequestPtr& req, std::function<void(const HttpR
         data.insert("lang", lang_n);
         data.insert("wiki_url", toUrl(wiki_n));
         data.insert("title", page_n);
-        std::string create_link = "/wikies/" + toUrl(lang_n) + "/" + toUrl(wiki_n) + "/" + toUrl(tr(lang_n, "service_page_create_page")) + "/" + toUrl(tr(lang_n, "nav_create_page"));
-        data.insert("content", "<p>" + tr(lang_n, "add_content") + " <a href=\"" + create_link + "\">" + tr(lang_n, "nav_create_page") + "</a></p>");
+        string content = "<p>" + tr(lang_n, "create_page") + "</p>";
+        data.insert("!content", content);
         callback(HttpResponse::newHttpViewResponse("wiki_page", data));
         return;
     }
@@ -132,7 +140,6 @@ void WikiCtrl::getPage(const HttpRequestPtr& req, std::function<void(const HttpR
     {
         auto resp = HttpResponse::newHttpResponse();
         resp->setStatusCode(k400BadRequest);
-        resp->setBody(tr(lang_n, "page_not_found"));
         callback(resp);
         return;
     }
@@ -144,36 +151,44 @@ void WikiCtrl::getPage(const HttpRequestPtr& req, std::function<void(const HttpR
         callback(resp);
         return;
     }
-    std::string content_body;
-    std::ifstream file(safe_content_file, std::ios::binary);
+    string content_body;
+    ifstream file(safe_content_file, ios::binary);
     if (file.is_open())
     {
-        std::stringstream buffer;
+        stringstream buffer;
         buffer << file.rdbuf();
         content_body = buffer.str();
     }
-    else
+    if (isBlank(content_body))
     {
-        content_body = "<p>Ошибка чтения файла.</p>";
+        HttpViewData data;
+        insertLabels(data, lang_n);
+        data.insert("lang", lang_n);
+        data.insert("wiki_url", toUrl(wiki_n));
+        data.insert("title", page_n);
+        string content = "<p>" + tr(lang_n, "add_content") + "</p>";
+        data.insert("!content", content);
+        callback(HttpResponse::newHttpViewResponse("wiki_page", data));
+        return;
     }
     HttpViewData data;
     insertLabels(data, lang_n);
     data.insert("lang", lang_n);
     data.insert("wiki_url", urlPart(wiki_n));
     data.insert("title", page_n);
-    data.insert("content", content_body);
+    data.insert("!content", content_body);
     callback(HttpResponse::newHttpViewResponse("wiki_page", data));
 }
-static auto unknownPath(const std::string& lang)
+static auto unknownPath(const string& lang)
 {
     auto resp = HttpResponse::newHttpResponse();
     resp->setStatusCode(k404NotFound);
     resp->setBody(tr(lang, "page_not_found"));
     return resp;
 }
-void WikiCtrl::getCreateWikiPage(const HttpRequestPtr& req, std::function<void(const HttpResponsePtr&)>&& callback, const std::string& lang, const std::string& create_wiki_page)
+void WikiCtrl::getCreateWikiPage(const HttpRequestPtr& req, function<void(const HttpResponsePtr&)>&& callback, const string& lang, const string& create_wiki_page)
 {
-    std::string lang_n = normalizeName(lang);
+    string lang_n = normalizeName(lang);
     if (normalizeName(create_wiki_page) != tr(lang_n, "nav_create_wiki"))
     {
         callback(unknownPath(lang_n));
@@ -184,9 +199,9 @@ void WikiCtrl::getCreateWikiPage(const HttpRequestPtr& req, std::function<void(c
     data.insert("lang", lang_n);
     callback(HttpResponse::newHttpViewResponse("create_wiki", data));
 }
-void WikiCtrl::createWiki(const HttpRequestPtr& req, std::function<void(const HttpResponsePtr&)>&& callback, const std::string& lang, const std::string& create_wiki_page)
+void WikiCtrl::createWiki(const HttpRequestPtr& req, function<void(const HttpResponsePtr&)>&& callback, const string& lang, const string& create_wiki_page)
 {
-    std::string lang_n = normalizeName(lang);
+    string lang_n = normalizeName(lang);
     if (normalizeName(create_wiki_page) != tr(lang_n, "nav_create_wiki"))
     {
         callback(unknownPath(lang_n));
@@ -226,13 +241,13 @@ void WikiCtrl::createWiki(const HttpRequestPtr& req, std::function<void(const Ht
     _wsystem(utf8ToWide(command).c_str());
     auto resp = HttpResponse::newHttpResponse();
     resp->setStatusCode(k302Found);
-    std::string full_wiki_name = safe_wiki_name + tr(lang_n, "wiki");
+    string full_wiki_name = safe_wiki_name + tr(lang_n, "wiki");
     resp->addHeader("Location", "/wikies/" + toUrl(lang_n) + "/" + toUrl(full_wiki_name) + "/" + toUrl(full_wiki_name));
     callback(resp);
 }
-void WikiCtrl::getCreateSpecialPageCreatePage(const HttpRequestPtr& req, std::function<void(const HttpResponsePtr&)>&& callback, const std::string& lang, const std::string& wiki_name, const std::string& service_page, const std::string& create_page_page)
+void WikiCtrl::getCreateSpecialPageCreatePage(const HttpRequestPtr& req, function<void(const HttpResponsePtr&)>&& callback, const string& lang, const string& wiki_name, const string& service_page, const string& create_page_page)
 {
-    std::string lang_n = normalizeName(lang);
+    string lang_n = normalizeName(lang);
     if (!isServicePath(lang, service_page, create_page_page))
     {
         callback(unknownPath(lang_n));
@@ -244,17 +259,17 @@ void WikiCtrl::getCreateSpecialPageCreatePage(const HttpRequestPtr& req, std::fu
     data.insert("wiki_url", urlPart(normalizeName(wiki_name)));
     callback(HttpResponse::newHttpViewResponse("create_page", data));
 }
-void WikiCtrl::createPage(const HttpRequestPtr& req, std::function<void(const HttpResponsePtr&)>&& callback, const std::string& lang, const std::string& wiki_name, const std::string& service_page, const std::string& create_page_page)
+void WikiCtrl::createPage(const HttpRequestPtr& req, function<void(const HttpResponsePtr&)>&& callback, const string& lang, const string& wiki_name, const string& service_page, const string& create_page_page)
 {
-    std::string lang_n = normalizeName(lang);
-    std::string wiki_n = normalizeName(wiki_name);
+    string lang_n = normalizeName(lang);
+    string wiki_n = normalizeName(wiki_name);
     if (!isServicePath(lang, service_page, create_page_page))
     {
         callback(unknownPath(lang_n));
         return;
     }
-    std::string page_title = req->getParameter("title");
-    std::string safe_page_title;
+    string page_title = req->getParameter("title");
+    string safe_page_title;
     for (size_t counter = 0; counter < page_title.size(); counter++)
     {
         if (allowedChar(page_title, counter))
@@ -291,7 +306,7 @@ void WikiCtrl::createPage(const HttpRequestPtr& req, std::function<void(const Ht
         return;
     }
     fs::path exe = fs::current_path().parent_path() / "utils" / "create_page.exe";
-    std::string command = exe.string() + " \"" + wiki_n + "\" \"" + lang_n + "\" \"" + safe_page_title + "\"";
+    string command = exe.string() + " \"" + wiki_n + "\" \"" + lang_n + "\" \"" + safe_page_title + "\"";
     LOG_INFO << "WIKI " << wiki_n << " LANG " << lang_n << " PAGE " << safe_page_title;
     LOG_INFO << "CMD " << command;
     int ret = _wsystem(utf8ToWide(command).c_str());
