@@ -103,7 +103,7 @@ events:
       The output was:
       0
       ╨Т╨╡╤А╤Б╨╕╤П MSBuild 17.14.40+3e7442088 ╨┤╨╗╤П .NET Framework
-      ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 23.12.2026 18:28:16.
+      ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 26.12.2026 16:33:00.
       
       ╨Я╤А╨╛╨╡╨║╤В "D:\\FWE\\host\\build\\CMakeFiles\\4.1.6\\CompilerIdCXX\\CompilerIdCXX.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
       PrepareForBuild:
@@ -132,7 +132,7 @@ events:
           ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
           ╨Ю╤И╨╕╨▒╨╛╨║: 0
       
-      ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:01.32
+      ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:01.05
       
       
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
@@ -3854,8 +3854,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-s7e942"
-      binary: "D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-s7e942"
+      source: "D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-nd32i2"
+      binary: "D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-nd32i2"
     cmakeVariables:
       CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
       CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
@@ -3869,40 +3869,40 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: 'D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-s7e942'
+        Change Dir: 'D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-nd32i2'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_19536.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_bfd00.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
         ╨Т╨╡╤А╤Б╨╕╤П MSBuild 17.14.40+3e7442088 ╨┤╨╗╤П .NET Framework
-        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 23.12.2026 18:28:18.
+        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 26.12.2026 16:33:01.
         
-        ╨Я╤А╨╛╨╡╨║╤В "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s7e942\\cmTC_19536.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        ╨Я╤А╨╛╨╡╨║╤В "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-nd32i2\\cmTC_bfd00.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
         PrepareForBuild:
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_19536.dir\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_bfd00.dir\\Debug\\".
           ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s7e942\\Debug\\".
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_19536.dir\\Debug\\cmTC_19536.tlog\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-nd32i2\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_bfd00.dir\\Debug\\cmTC_bfd00.tlog\\".
         InitializeBuildStatus:
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_19536.dir\\Debug\\cmTC_19536.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
-          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_19536.dir\\Debug\\cmTC_19536.tlog\\unsuccessfulbuild".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_bfd00.dir\\Debug\\cmTC_bfd00.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_bfd00.dir\\Debug\\cmTC_bfd00.tlog\\unsuccessfulbuild".
         ClCompile:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /Fo"cmTC_19536.dir\\Debug\\\\" /Fd"cmTC_19536.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\Programs\\CMake\\share\\cmake-4.1\\Modules\\CMakeCXXCompilerABI.cpp"
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /Fo"cmTC_bfd00.dir\\Debug\\\\" /Fd"cmTC_bfd00.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\Programs\\CMake\\share\\cmake-4.1\\Modules\\CMakeCXXCompilerABI.cpp"
           ╨Ю╨┐╤В╨╕╨╝╨╕╨╖╨╕╤А╤Г╤О╤Й╨╕╨╣ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А Microsoft (R) C/C++ ╨▓╨╡╤А╤Б╨╕╨╕ 19.44.35225 ╨┤╨╗╤П x64
           (C) ╨Ъ╨╛╤А╨┐╨╛╤А╨░╤Ж╨╕╤П ╨Ь╨░╨╣╨║╤А╨╛╤Б╨╛╤Д╤В (Microsoft Corporation).  ╨Т╤Б╨╡ ╨┐╤А╨░╨▓╨░ ╨╖╨░╤Й╨╕╤Й╨╡╨╜╤Л.
-          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /Fo"cmTC_19536.dir\\Debug\\\\" /Fd"cmTC_19536.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\Programs\\CMake\\share\\cmake-4.1\\Modules\\CMakeCXXCompilerABI.cpp"
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /Fo"cmTC_bfd00.dir\\Debug\\\\" /Fd"cmTC_bfd00.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\Programs\\CMake\\share\\cmake-4.1\\Modules\\CMakeCXXCompilerABI.cpp"
           CMakeCXXCompilerABI.cpp
         Link:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s7e942\\Debug\\cmTC_19536.exe" /INCREMENTAL /ILK:"cmTC_19536.dir\\Debug\\cmTC_19536.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-s7e942/Debug/cmTC_19536.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-s7e942/Debug/cmTC_19536.lib" /MACHINE:X64  /machine:x64 cmTC_19536.dir\\Debug\\CMakeCXXCompilerABI.obj
-          cmTC_19536.vcxproj -> D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s7e942\\Debug\\cmTC_19536.exe
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-nd32i2\\Debug\\cmTC_bfd00.exe" /INCREMENTAL /ILK:"cmTC_bfd00.dir\\Debug\\cmTC_bfd00.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-nd32i2/Debug/cmTC_bfd00.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-nd32i2/Debug/cmTC_bfd00.lib" /MACHINE:X64  /machine:x64 cmTC_bfd00.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_bfd00.vcxproj -> D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-nd32i2\\Debug\\cmTC_bfd00.exe
         FinalizeBuildStatus:
-          ╨д╨░╨╣╨╗ "cmTC_19536.dir\\Debug\\cmTC_19536.tlog\\unsuccessfulbuild" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
-          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_19536.dir\\Debug\\cmTC_19536.tlog\\cmTC_19536.lastbuildstate".
-        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s7e942\\cmTC_19536.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+          ╨д╨░╨╣╨╗ "cmTC_bfd00.dir\\Debug\\cmTC_bfd00.tlog\\unsuccessfulbuild" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_bfd00.dir\\Debug\\cmTC_bfd00.tlog\\cmTC_bfd00.lastbuildstate".
+        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-nd32i2\\cmTC_bfd00.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
         
         ╨б╨▒╨╛╤А╨║╨░ ╤Г╤Б╨┐╨╡╤И╨╜╨╛ ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░.
             ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
             ╨Ю╤И╨╕╨▒╨╛╨║: 0
         
-        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:01.09
+        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:01.14
         
       exitCode: 0
   -
@@ -3941,8 +3941,8 @@ events:
     checks:
       - "Looking for C++ include any"
     directories:
-      source: "D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-hzerfw"
-      binary: "D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-hzerfw"
+      source: "D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-l1xkq7"
+      binary: "D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-l1xkq7"
     cmakeVariables:
       CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
       CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
@@ -3955,46 +3955,46 @@ events:
       variable: "HAS_ANY"
       cached: true
       stdout: |
-        Change Dir: 'D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-hzerfw'
+        Change Dir: 'D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-l1xkq7'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_0b258.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_57036.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
         ╨Т╨╡╤А╤Б╨╕╤П MSBuild 17.14.40+3e7442088 ╨┤╨╗╤П .NET Framework
-        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 23.12.2026 18:28:20.
+        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 26.12.2026 16:33:03.
         
-        ╨Я╤А╨╛╨╡╨║╤В "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-hzerfw\\cmTC_0b258.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        ╨Я╤А╨╛╨╡╨║╤В "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-l1xkq7\\cmTC_57036.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
         PrepareForBuild:
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_0b258.dir\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_57036.dir\\Debug\\".
           ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-hzerfw\\Debug\\".
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_0b258.dir\\Debug\\cmTC_0b258.tlog\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-l1xkq7\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_57036.dir\\Debug\\cmTC_57036.tlog\\".
         InitializeBuildStatus:
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_0b258.dir\\Debug\\cmTC_0b258.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
-          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_0b258.dir\\Debug\\cmTC_0b258.tlog\\unsuccessfulbuild".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_57036.dir\\Debug\\cmTC_57036.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_57036.dir\\Debug\\cmTC_57036.tlog\\unsuccessfulbuild".
         ClCompile:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /Fo"cmTC_0b258.dir\\Debug\\\\" /Fd"cmTC_0b258.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-hzerfw\\CheckIncludeFile.cxx"
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /Fo"cmTC_57036.dir\\Debug\\\\" /Fd"cmTC_57036.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-l1xkq7\\CheckIncludeFile.cxx"
           ╨Ю╨┐╤В╨╕╨╝╨╕╨╖╨╕╤А╤Г╤О╤Й╨╕╨╣ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А Microsoft (R) C/C++ ╨▓╨╡╤А╤Б╨╕╨╕ 19.44.35225 ╨┤╨╗╤П x64
           (C) ╨Ъ╨╛╤А╨┐╨╛╤А╨░╤Ж╨╕╤П ╨Ь╨░╨╣╨║╤А╨╛╤Б╨╛╤Д╤В (Microsoft Corporation).  ╨Т╤Б╨╡ ╨┐╤А╨░╨▓╨░ ╨╖╨░╤Й╨╕╤Й╨╡╨╜╤Л.
-          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /Fo"cmTC_0b258.dir\\Debug\\\\" /Fd"cmTC_0b258.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-hzerfw\\CheckIncludeFile.cxx"
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /Fo"cmTC_57036.dir\\Debug\\\\" /Fd"cmTC_57036.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-l1xkq7\\CheckIncludeFile.cxx"
           CheckIncludeFile.cxx
-        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\include\\any(12): warning STL4038: The contents of <any> are available only with C++17 or later. [D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-hzerfw\\cmTC_0b258.vcxproj]
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\include\\any(12): warning STL4038: The contents of <any> are available only with C++17 or later. [D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-l1xkq7\\cmTC_57036.vcxproj]
         Link:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-hzerfw\\Debug\\cmTC_0b258.exe" /INCREMENTAL /ILK:"cmTC_0b258.dir\\Debug\\cmTC_0b258.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-hzerfw/Debug/cmTC_0b258.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-hzerfw/Debug/cmTC_0b258.lib" /MACHINE:X64  /machine:x64 cmTC_0b258.dir\\Debug\\CheckIncludeFile.obj
-          cmTC_0b258.vcxproj -> D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-hzerfw\\Debug\\cmTC_0b258.exe
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-l1xkq7\\Debug\\cmTC_57036.exe" /INCREMENTAL /ILK:"cmTC_57036.dir\\Debug\\cmTC_57036.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-l1xkq7/Debug/cmTC_57036.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-l1xkq7/Debug/cmTC_57036.lib" /MACHINE:X64  /machine:x64 cmTC_57036.dir\\Debug\\CheckIncludeFile.obj
+          cmTC_57036.vcxproj -> D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-l1xkq7\\Debug\\cmTC_57036.exe
         FinalizeBuildStatus:
-          ╨д╨░╨╣╨╗ "cmTC_0b258.dir\\Debug\\cmTC_0b258.tlog\\unsuccessfulbuild" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
-          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_0b258.dir\\Debug\\cmTC_0b258.tlog\\cmTC_0b258.lastbuildstate".
-        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-hzerfw\\cmTC_0b258.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+          ╨д╨░╨╣╨╗ "cmTC_57036.dir\\Debug\\cmTC_57036.tlog\\unsuccessfulbuild" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_57036.dir\\Debug\\cmTC_57036.tlog\\cmTC_57036.lastbuildstate".
+        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-l1xkq7\\cmTC_57036.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
         
         ╨б╨▒╨╛╤А╨║╨░ ╤Г╤Б╨┐╨╡╤И╨╜╨╛ ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░.
         
-        "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-hzerfw\\cmTC_0b258.vcxproj" (╤Ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) (1) ->
+        "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-l1xkq7\\cmTC_57036.vcxproj" (╤Ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) (1) ->
         (╨ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ClCompile) -> 
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\include\\any(12): warning STL4038: The contents of <any> are available only with C++17 or later. [D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-hzerfw\\cmTC_0b258.vcxproj]
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\include\\any(12): warning STL4038: The contents of <any> are available only with C++17 or later. [D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-l1xkq7\\cmTC_57036.vcxproj]
         
             ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 1
             ╨Ю╤И╨╕╨▒╨╛╨║: 0
         
-        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:01.24
+        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:01.05
         
       exitCode: 0
   -
@@ -4005,8 +4005,8 @@ events:
     checks:
       - "Looking for C++ include string_view"
     directories:
-      source: "D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-2s4vn5"
-      binary: "D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-2s4vn5"
+      source: "D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-38uq5k"
+      binary: "D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-38uq5k"
     cmakeVariables:
       CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
       CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
@@ -4019,46 +4019,46 @@ events:
       variable: "HAS_STRING_VIEW"
       cached: true
       stdout: |
-        Change Dir: 'D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-2s4vn5'
+        Change Dir: 'D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-38uq5k'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_dd5f7.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_22d3f.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
         ╨Т╨╡╤А╤Б╨╕╤П MSBuild 17.14.40+3e7442088 ╨┤╨╗╤П .NET Framework
-        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 23.12.2026 18:28:21.
+        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 26.12.2026 16:33:05.
         
-        ╨Я╤А╨╛╨╡╨║╤В "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-2s4vn5\\cmTC_dd5f7.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        ╨Я╤А╨╛╨╡╨║╤В "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-38uq5k\\cmTC_22d3f.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
         PrepareForBuild:
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_dd5f7.dir\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_22d3f.dir\\Debug\\".
           ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-2s4vn5\\Debug\\".
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_dd5f7.dir\\Debug\\cmTC_dd5f7.tlog\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-38uq5k\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_22d3f.dir\\Debug\\cmTC_22d3f.tlog\\".
         InitializeBuildStatus:
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_dd5f7.dir\\Debug\\cmTC_dd5f7.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
-          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_dd5f7.dir\\Debug\\cmTC_dd5f7.tlog\\unsuccessfulbuild".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_22d3f.dir\\Debug\\cmTC_22d3f.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_22d3f.dir\\Debug\\cmTC_22d3f.tlog\\unsuccessfulbuild".
         ClCompile:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /Fo"cmTC_dd5f7.dir\\Debug\\\\" /Fd"cmTC_dd5f7.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-2s4vn5\\CheckIncludeFile.cxx"
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /Fo"cmTC_22d3f.dir\\Debug\\\\" /Fd"cmTC_22d3f.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-38uq5k\\CheckIncludeFile.cxx"
           ╨Ю╨┐╤В╨╕╨╝╨╕╨╖╨╕╤А╤Г╤О╤Й╨╕╨╣ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А Microsoft (R) C/C++ ╨▓╨╡╤А╤Б╨╕╨╕ 19.44.35225 ╨┤╨╗╤П x64
           (C) ╨Ъ╨╛╤А╨┐╨╛╤А╨░╤Ж╨╕╤П ╨Ь╨░╨╣╨║╤А╨╛╤Б╨╛╤Д╤В (Microsoft Corporation).  ╨Т╤Б╨╡ ╨┐╤А╨░╨▓╨░ ╨╖╨░╤Й╨╕╤Й╨╡╨╜╤Л.
-          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /Fo"cmTC_dd5f7.dir\\Debug\\\\" /Fd"cmTC_dd5f7.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-2s4vn5\\CheckIncludeFile.cxx"
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /Fo"cmTC_22d3f.dir\\Debug\\\\" /Fd"cmTC_22d3f.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-38uq5k\\CheckIncludeFile.cxx"
           CheckIncludeFile.cxx
-        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\include\\string_view(12): warning STL4038: The contents of <string_view> are available only with C++17 or later. [D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-2s4vn5\\cmTC_dd5f7.vcxproj]
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\include\\string_view(12): warning STL4038: The contents of <string_view> are available only with C++17 or later. [D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-38uq5k\\cmTC_22d3f.vcxproj]
         Link:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-2s4vn5\\Debug\\cmTC_dd5f7.exe" /INCREMENTAL /ILK:"cmTC_dd5f7.dir\\Debug\\cmTC_dd5f7.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-2s4vn5/Debug/cmTC_dd5f7.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-2s4vn5/Debug/cmTC_dd5f7.lib" /MACHINE:X64  /machine:x64 cmTC_dd5f7.dir\\Debug\\CheckIncludeFile.obj
-          cmTC_dd5f7.vcxproj -> D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-2s4vn5\\Debug\\cmTC_dd5f7.exe
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-38uq5k\\Debug\\cmTC_22d3f.exe" /INCREMENTAL /ILK:"cmTC_22d3f.dir\\Debug\\cmTC_22d3f.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-38uq5k/Debug/cmTC_22d3f.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-38uq5k/Debug/cmTC_22d3f.lib" /MACHINE:X64  /machine:x64 cmTC_22d3f.dir\\Debug\\CheckIncludeFile.obj
+          cmTC_22d3f.vcxproj -> D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-38uq5k\\Debug\\cmTC_22d3f.exe
         FinalizeBuildStatus:
-          ╨д╨░╨╣╨╗ "cmTC_dd5f7.dir\\Debug\\cmTC_dd5f7.tlog\\unsuccessfulbuild" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
-          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_dd5f7.dir\\Debug\\cmTC_dd5f7.tlog\\cmTC_dd5f7.lastbuildstate".
-        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-2s4vn5\\cmTC_dd5f7.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+          ╨д╨░╨╣╨╗ "cmTC_22d3f.dir\\Debug\\cmTC_22d3f.tlog\\unsuccessfulbuild" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_22d3f.dir\\Debug\\cmTC_22d3f.tlog\\cmTC_22d3f.lastbuildstate".
+        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-38uq5k\\cmTC_22d3f.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
         
         ╨б╨▒╨╛╤А╨║╨░ ╤Г╤Б╨┐╨╡╤И╨╜╨╛ ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░.
         
-        "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-2s4vn5\\cmTC_dd5f7.vcxproj" (╤Ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) (1) ->
+        "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-38uq5k\\cmTC_22d3f.vcxproj" (╤Ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) (1) ->
         (╨ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ClCompile) -> 
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\include\\string_view(12): warning STL4038: The contents of <string_view> are available only with C++17 or later. [D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-2s4vn5\\cmTC_dd5f7.vcxproj]
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\include\\string_view(12): warning STL4038: The contents of <string_view> are available only with C++17 or later. [D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-38uq5k\\cmTC_22d3f.vcxproj]
         
             ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 1
             ╨Ю╤И╨╕╨▒╨╛╨║: 0
         
-        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:01.16
+        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:00.93
         
       exitCode: 0
   -
@@ -4069,8 +4069,8 @@ events:
     checks:
       - "Looking for C++ include coroutine"
     directories:
-      source: "D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-mqusx9"
-      binary: "D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-mqusx9"
+      source: "D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-kse0xw"
+      binary: "D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-kse0xw"
     cmakeVariables:
       CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
       CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
@@ -4083,46 +4083,46 @@ events:
       variable: "HAS_COROUTINE"
       cached: true
       stdout: |
-        Change Dir: 'D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-mqusx9'
+        Change Dir: 'D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-kse0xw'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_84ffe.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_62a2d.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
         ╨Т╨╡╤А╤Б╨╕╤П MSBuild 17.14.40+3e7442088 ╨┤╨╗╤П .NET Framework
-        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 23.12.2026 18:28:23.
+        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 26.12.2026 16:33:06.
         
-        ╨Я╤А╨╛╨╡╨║╤В "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-mqusx9\\cmTC_84ffe.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        ╨Я╤А╨╛╨╡╨║╤В "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kse0xw\\cmTC_62a2d.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
         PrepareForBuild:
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_84ffe.dir\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_62a2d.dir\\Debug\\".
           ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-mqusx9\\Debug\\".
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_84ffe.dir\\Debug\\cmTC_84ffe.tlog\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kse0xw\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_62a2d.dir\\Debug\\cmTC_62a2d.tlog\\".
         InitializeBuildStatus:
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_84ffe.dir\\Debug\\cmTC_84ffe.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
-          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_84ffe.dir\\Debug\\cmTC_84ffe.tlog\\unsuccessfulbuild".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_62a2d.dir\\Debug\\cmTC_62a2d.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_62a2d.dir\\Debug\\cmTC_62a2d.tlog\\unsuccessfulbuild".
         ClCompile:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /Fo"cmTC_84ffe.dir\\Debug\\\\" /Fd"cmTC_84ffe.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-mqusx9\\CheckIncludeFile.cxx"
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /Fo"cmTC_62a2d.dir\\Debug\\\\" /Fd"cmTC_62a2d.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kse0xw\\CheckIncludeFile.cxx"
           ╨Ю╨┐╤В╨╕╨╝╨╕╨╖╨╕╤А╤Г╤О╤Й╨╕╨╣ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А Microsoft (R) C/C++ ╨▓╨╡╤А╤Б╨╕╨╕ 19.44.35225 ╨┤╨╗╤П x64
           (C) ╨Ъ╨╛╤А╨┐╨╛╤А╨░╤Ж╨╕╤П ╨Ь╨░╨╣╨║╤А╨╛╤Б╨╛╤Д╤В (Microsoft Corporation).  ╨Т╤Б╨╡ ╨┐╤А╨░╨▓╨░ ╨╖╨░╤Й╨╕╤Й╨╡╨╜╤Л.
-          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /Fo"cmTC_84ffe.dir\\Debug\\\\" /Fd"cmTC_84ffe.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-mqusx9\\CheckIncludeFile.cxx"
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /Fo"cmTC_62a2d.dir\\Debug\\\\" /Fd"cmTC_62a2d.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kse0xw\\CheckIncludeFile.cxx"
           CheckIncludeFile.cxx
-        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\include\\coroutine(17): warning STL4038: The contents of <coroutine> are available only with C++20 or later or /await:strict. [D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-mqusx9\\cmTC_84ffe.vcxproj]
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\include\\coroutine(17): warning STL4038: The contents of <coroutine> are available only with C++20 or later or /await:strict. [D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kse0xw\\cmTC_62a2d.vcxproj]
         Link:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-mqusx9\\Debug\\cmTC_84ffe.exe" /INCREMENTAL /ILK:"cmTC_84ffe.dir\\Debug\\cmTC_84ffe.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-mqusx9/Debug/cmTC_84ffe.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-mqusx9/Debug/cmTC_84ffe.lib" /MACHINE:X64  /machine:x64 cmTC_84ffe.dir\\Debug\\CheckIncludeFile.obj
-          cmTC_84ffe.vcxproj -> D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-mqusx9\\Debug\\cmTC_84ffe.exe
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kse0xw\\Debug\\cmTC_62a2d.exe" /INCREMENTAL /ILK:"cmTC_62a2d.dir\\Debug\\cmTC_62a2d.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-kse0xw/Debug/cmTC_62a2d.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-kse0xw/Debug/cmTC_62a2d.lib" /MACHINE:X64  /machine:x64 cmTC_62a2d.dir\\Debug\\CheckIncludeFile.obj
+          cmTC_62a2d.vcxproj -> D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kse0xw\\Debug\\cmTC_62a2d.exe
         FinalizeBuildStatus:
-          ╨д╨░╨╣╨╗ "cmTC_84ffe.dir\\Debug\\cmTC_84ffe.tlog\\unsuccessfulbuild" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
-          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_84ffe.dir\\Debug\\cmTC_84ffe.tlog\\cmTC_84ffe.lastbuildstate".
-        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-mqusx9\\cmTC_84ffe.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+          ╨д╨░╨╣╨╗ "cmTC_62a2d.dir\\Debug\\cmTC_62a2d.tlog\\unsuccessfulbuild" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_62a2d.dir\\Debug\\cmTC_62a2d.tlog\\cmTC_62a2d.lastbuildstate".
+        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kse0xw\\cmTC_62a2d.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
         
         ╨б╨▒╨╛╤А╨║╨░ ╤Г╤Б╨┐╨╡╤И╨╜╨╛ ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░.
         
-        "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-mqusx9\\cmTC_84ffe.vcxproj" (╤Ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) (1) ->
+        "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kse0xw\\cmTC_62a2d.vcxproj" (╤Ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) (1) ->
         (╨ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ClCompile) -> 
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\include\\coroutine(17): warning STL4038: The contents of <coroutine> are available only with C++20 or later or /await:strict. [D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-mqusx9\\cmTC_84ffe.vcxproj]
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\include\\coroutine(17): warning STL4038: The contents of <coroutine> are available only with C++20 or later or /await:strict. [D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-kse0xw\\cmTC_62a2d.vcxproj]
         
             ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 1
             ╨Ю╤И╨╕╨▒╨╛╨║: 0
         
-        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:01.07
+        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:01.14
         
       exitCode: 0
   -
@@ -5079,8 +5079,8 @@ events:
     checks:
       - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
     directories:
-      source: "D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-89jokd"
-      binary: "D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-89jokd"
+      source: "D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-lp7pbm"
+      binary: "D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-lp7pbm"
     cmakeVariables:
       CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
       CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
@@ -5094,63 +5094,62 @@ events:
       variable: "CMAKE_HAVE_LIBC_PTHREAD"
       cached: true
       stdout: |
-        Change Dir: 'D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-89jokd'
+        Change Dir: 'D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-lp7pbm'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_a6ce0.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_d4a07.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
         ╨Т╨╡╤А╤Б╨╕╤П MSBuild 17.14.40+3e7442088 ╨┤╨╗╤П .NET Framework
-        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 23.12.2026 18:28:25.
+        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 26.12.2026 16:33:08.
         
-        ╨Я╤А╨╛╨╡╨║╤В "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-89jokd\\cmTC_a6ce0.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        ╨Я╤А╨╛╨╡╨║╤В "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lp7pbm\\cmTC_d4a07.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
         PrepareForBuild:
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_a6ce0.dir\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_d4a07.dir\\Debug\\".
           ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-89jokd\\Debug\\".
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_a6ce0.dir\\Debug\\cmTC_a6ce0.tlog\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lp7pbm\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_d4a07.dir\\Debug\\cmTC_d4a07.tlog\\".
         InitializeBuildStatus:
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_a6ce0.dir\\Debug\\cmTC_a6ce0.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
-          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_a6ce0.dir\\Debug\\cmTC_a6ce0.tlog\\unsuccessfulbuild".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_d4a07.dir\\Debug\\cmTC_d4a07.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_d4a07.dir\\Debug\\cmTC_d4a07.tlog\\unsuccessfulbuild".
         SetModuleDependencies:
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_a6ce0.dir\\Debug\\cmTC_a6ce0_MD.tlog\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_d4a07.dir\\Debug\\cmTC_d4a07_MD.tlog\\".
           ╨Я╤А╨╛╨▓╨╡╤А╨║╨░ ╨╕╤Б╤В╨╛╤З╨╜╨╕╨║╨╛╨▓ ╨╜╨░ ╨╜╨░╨╗╨╕╤З╨╕╨╡ ╨╖╨░╨▓╨╕╤Б╨╕╨╝╨╛╤Б╤В╨╡╨╣ ╨╝╨╛╨┤╤Г╨╗╤ПтАж
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /FS /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /std:c++20 /ifcOutput "cmTC_a6ce0.dir\\Debug\\\\" /scanDependencies "cmTC_a6ce0.dir\\Debug\\\\" /Fo"cmTC_a6ce0.dir\\Debug\\\\" /Fd"cmTC_a6ce0.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-89jokd\\src.cxx"
-          ╨Ю╨┐╤В╨╕╨╝╨╕╨╖╨╕╤А╤Г╤О╤Й╨╕╨╣ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А Microsoft (R) C/C++ ╨▓╨╡╤А╤Б╨╕╨╕ 19.44.35225 ╨┤╨╗╤П x64
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /FS /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /std:c++20 /ifcOutput "cmTC_d4a07.dir\\Debug\\\\" /scanDependencies "cmTC_d4a07.dir\\Debug\\\\" /Fo"cmTC_d4a07.dir\\Debug\\\\" /Fd"cmTC_d4a07.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lp7pbm\\src.cxx"
+        D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lp7pbm\\src.cxx(1,10): fatal  error C1083: тХР╤Е ╤Ф╤Д╤А╤Е╨Д╤С┬а ╤О╨Д╤К╨БтИЪ╨ДтДЦ ╨З╤А╤Й╤Л ╤В╤К╤ЛтЦа╤Ю╤Е╤Н╤И╤Е: pthread.h: No such file or directory, [D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lp7pbm\\cmTC_d4a07.vcxproj]
           (C) ╨Ъ╨╛╤А╨┐╨╛╤А╨░╤Ж╨╕╤П ╨Ь╨░╨╣╨║╤А╨╛╤Б╨╛╤Д╤В (Microsoft Corporation).  ╨Т╤Б╨╡ ╨┐╤А╨░╨▓╨░ ╨╖╨░╤Й╨╕╤Й╨╡╨╜╤Л.
-          cl /c /Zi /W3 /WX- /diagnostics:column /FS /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /std:c++20 /ifcOutput "cmTC_a6ce0.dir\\Debug\\\\" /scanDependencies "cmTC_a6ce0.dir\\Debug\\\\" /Fo"cmTC_a6ce0.dir\\Debug\\\\" /Fd"cmTC_a6ce0.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-89jokd\\src.cxx"
+          cl /c /Zi /W3 /WX- /diagnostics:column /FS /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /std:c++20 /ifcOutput "cmTC_d4a07.dir\\Debug\\\\" /scanDependencies "cmTC_d4a07.dir\\Debug\\\\" /Fo"cmTC_d4a07.dir\\Debug\\\\" /Fd"cmTC_d4a07.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lp7pbm\\src.cxx"
           src.cxx
-        D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-89jokd\\src.cxx(1,10): fatal  error C1083: тХР╤Е ╤Ф╤Д╤А╤Е╨Д╤С┬а ╤О╨Д╤К╨БтИЪ╨ДтДЦ ╨З╤А╤Й╤Л ╤В╤К╤ЛтЦа╤Ю╤Е╤Н╤И╤Е: pthread.h: No such file or directory, [D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-89jokd\\cmTC_a6ce0.vcxproj]
-        D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-89jokd\\src.cxx(1,10): error C1083: ╨Э╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ ╨▓╨║╨╗╤О╤З╨╡╨╜╨╕╨╡: pthread.h: No such file or directory, [D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-89jokd\\cmTC_a6ce0.vcxproj]
-        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Microsoft\\VC\\v170\\Microsoft.CppCommon.targets(532,5): warning MSB8074: ╨╜╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨┐╤А╨╛╤З╨╕╤В╨░╤В╤М ╤Д╨░╨╣╨╗ ╨╖╨░╨▓╨╕╤Б╨╕╨╝╨╛╤Б╤В╨╡╨╣ ╨╝╨╛╨┤╤Г╨╗╤П cmTC_a6ce0.dir\\Debug\\src.cxx.module.json: ╨Ю╨╢╨╕╨┤╨░╨╡╤В╤Б╤П ╤Н╨╗╨╡╨╝╨╡╨╜╤В "root" ╨╕╨╖ ╨┐╤А╨╛╤Б╤В╤А╨░╨╜╤Б╤В╨▓╨░ ╨╕╨╝╨╡╨╜ "".. ╨Ю╨▒╨╜╨░╤А╤Г╨╢╨╡╨╜ "None" ╤Б ╨╕╨╝╨╡╨╜╨╡╨╝ "", ╨┐╤А╨╛╤Б╤В╤А╨░╨╜╤Б╤В╨▓╨╛ ╨╕╨╝╨╡╨╜ "". . ╨Я╨╛╤А╤П╨┤╨╛╨║ ╤Б╨▒╨╛╤А╨║╨╕ ╨╝╨╛╨╢╨╡╤В ╨▒╤Л╤В╤М ╨╜╨╡╨▓╨╡╤А╨╜╤Л╨╝. [D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-89jokd\\cmTC_a6ce0.vcxproj]
+        D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lp7pbm\\src.cxx(1,10): error C1083: ╨Э╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ ╨▓╨║╨╗╤О╤З╨╡╨╜╨╕╨╡: pthread.h: No such file or directory, [D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lp7pbm\\cmTC_d4a07.vcxproj]
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Microsoft\\VC\\v170\\Microsoft.CppCommon.targets(532,5): warning MSB8074: ╨╜╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨┐╤А╨╛╤З╨╕╤В╨░╤В╤М ╤Д╨░╨╣╨╗ ╨╖╨░╨▓╨╕╤Б╨╕╨╝╨╛╤Б╤В╨╡╨╣ ╨╝╨╛╨┤╤Г╨╗╤П cmTC_d4a07.dir\\Debug\\src.cxx.module.json: ╨Ю╨╢╨╕╨┤╨░╨╡╤В╤Б╤П ╤Н╨╗╨╡╨╝╨╡╨╜╤В "root" ╨╕╨╖ ╨┐╤А╨╛╤Б╤В╤А╨░╨╜╤Б╤В╨▓╨░ ╨╕╨╝╨╡╨╜ "".. ╨Ю╨▒╨╜╨░╤А╤Г╨╢╨╡╨╜ "None" ╤Б ╨╕╨╝╨╡╨╜╨╡╨╝ "", ╨┐╤А╨╛╤Б╤В╤А╨░╨╜╤Б╤В╨▓╨╛ ╨╕╨╝╨╡╨╜ "". . ╨Я╨╛╤А╤П╨┤╨╛╨║ ╤Б╨▒╨╛╤А╨║╨╕ ╨╝╨╛╨╢╨╡╤В ╨▒╤Л╤В╤М ╨╜╨╡╨▓╨╡╤А╨╜╤Л╨╝. [D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lp7pbm\\cmTC_d4a07.vcxproj]
         ClCompile:
           ╨Ъ╨╛╨╝╨┐╨╕╨╗╤П╤Ж╨╕╤ПтАж
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /FS /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /std:c++20 /ifcOutput "cmTC_a6ce0.dir\\Debug\\\\" /Fo"cmTC_a6ce0.dir\\Debug\\\\" /Fd"cmTC_a6ce0.dir\\Debug\\vc143.pdb" /sourceDependencies "cmTC_a6ce0.dir\\Debug\\.d.json" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-89jokd\\src.cxx"
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /FS /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /std:c++20 /ifcOutput "cmTC_d4a07.dir\\Debug\\\\" /Fo"cmTC_d4a07.dir\\Debug\\\\" /Fd"cmTC_d4a07.dir\\Debug\\vc143.pdb" /sourceDependencies "cmTC_d4a07.dir\\Debug\\.d.json" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lp7pbm\\src.cxx"
           ╨Ю╨┐╤В╨╕╨╝╨╕╨╖╨╕╤А╤Г╤О╤Й╨╕╨╣ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А Microsoft (R) C/C++ ╨▓╨╡╤А╤Б╨╕╨╕ 19.44.35225 ╨┤╨╗╤П x64
           (C) ╨Ъ╨╛╤А╨┐╨╛╤А╨░╤Ж╨╕╤П ╨Ь╨░╨╣╨║╤А╨╛╤Б╨╛╤Д╤В (Microsoft Corporation).  ╨Т╤Б╨╡ ╨┐╤А╨░╨▓╨░ ╨╖╨░╤Й╨╕╤Й╨╡╨╜╤Л.
-          cl /c /Zi /W3 /WX- /diagnostics:column /FS /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /std:c++20 /ifcOutput "cmTC_a6ce0.dir\\Debug\\\\" /Fo"cmTC_a6ce0.dir\\Debug\\\\" /Fd"cmTC_a6ce0.dir\\Debug\\vc143.pdb" /sourceDependencies "cmTC_a6ce0.dir\\Debug\\.d.json" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-89jokd\\src.cxx"
+          cl /c /Zi /W3 /WX- /diagnostics:column /FS /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /std:c++20 /ifcOutput "cmTC_d4a07.dir\\Debug\\\\" /Fo"cmTC_d4a07.dir\\Debug\\\\" /Fd"cmTC_d4a07.dir\\Debug\\vc143.pdb" /sourceDependencies "cmTC_d4a07.dir\\Debug\\.d.json" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lp7pbm\\src.cxx"
           src.cxx
-        D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-89jokd\\src.cxx(1,10): error C1083: ╨Э╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ ╨▓╨║╨╗╤О╤З╨╡╨╜╨╕╨╡: pthread.h: No such file or directory, [D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-89jokd\\cmTC_a6ce0.vcxproj]
-        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-89jokd\\cmTC_a6ce0.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) ╤Б ╨╛╤И╨╕╨▒╨║╨╛╨╣.
+        D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lp7pbm\\src.cxx(1,10): error C1083: ╨Э╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ ╨▓╨║╨╗╤О╤З╨╡╨╜╨╕╨╡: pthread.h: No such file or directory, [D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lp7pbm\\cmTC_d4a07.vcxproj]
+        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lp7pbm\\cmTC_d4a07.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) ╤Б ╨╛╤И╨╕╨▒╨║╨╛╨╣.
         
         ╨Ю╤И╨╕╨▒╨║╨░ ╤Б╨▒╨╛╤А╨║╨╕.
         
-        "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-89jokd\\cmTC_a6ce0.vcxproj" (╤Ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) (1) ->
+        "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lp7pbm\\cmTC_d4a07.vcxproj" (╤Ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) (1) ->
         (╨ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В SetModuleDependencies) -> 
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Microsoft\\VC\\v170\\Microsoft.CppCommon.targets(532,5): warning MSB8074: ╨╜╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨┐╤А╨╛╤З╨╕╤В╨░╤В╤М ╤Д╨░╨╣╨╗ ╨╖╨░╨▓╨╕╤Б╨╕╨╝╨╛╤Б╤В╨╡╨╣ ╨╝╨╛╨┤╤Г╨╗╤П cmTC_a6ce0.dir\\Debug\\src.cxx.module.json: ╨Ю╨╢╨╕╨┤╨░╨╡╤В╤Б╤П ╤Н╨╗╨╡╨╝╨╡╨╜╤В "root" ╨╕╨╖ ╨┐╤А╨╛╤Б╤В╤А╨░╨╜╤Б╤В╨▓╨░ ╨╕╨╝╨╡╨╜ "".. ╨Ю╨▒╨╜╨░╤А╤Г╨╢╨╡╨╜ "None" ╤Б ╨╕╨╝╨╡╨╜╨╡╨╝ "", ╨┐╤А╨╛╤Б╤В╤А╨░╨╜╤Б╤В╨▓╨╛ ╨╕╨╝╨╡╨╜ "". . ╨Я╨╛╤А╤П╨┤╨╛╨║ ╤Б╨▒╨╛╤А╨║╨╕ ╨╝╨╛╨╢╨╡╤В ╨▒╤Л╤В╤М ╨╜╨╡╨▓╨╡╤А╨╜╤Л╨╝. [D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-89jokd\\cmTC_a6ce0.vcxproj]
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Microsoft\\VC\\v170\\Microsoft.CppCommon.targets(532,5): warning MSB8074: ╨╜╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨┐╤А╨╛╤З╨╕╤В╨░╤В╤М ╤Д╨░╨╣╨╗ ╨╖╨░╨▓╨╕╤Б╨╕╨╝╨╛╤Б╤В╨╡╨╣ ╨╝╨╛╨┤╤Г╨╗╤П cmTC_d4a07.dir\\Debug\\src.cxx.module.json: ╨Ю╨╢╨╕╨┤╨░╨╡╤В╤Б╤П ╤Н╨╗╨╡╨╝╨╡╨╜╤В "root" ╨╕╨╖ ╨┐╤А╨╛╤Б╤В╤А╨░╨╜╤Б╤В╨▓╨░ ╨╕╨╝╨╡╨╜ "".. ╨Ю╨▒╨╜╨░╤А╤Г╨╢╨╡╨╜ "None" ╤Б ╨╕╨╝╨╡╨╜╨╡╨╝ "", ╨┐╤А╨╛╤Б╤В╤А╨░╨╜╤Б╤В╨▓╨╛ ╨╕╨╝╨╡╨╜ "". . ╨Я╨╛╤А╤П╨┤╨╛╨║ ╤Б╨▒╨╛╤А╨║╨╕ ╨╝╨╛╨╢╨╡╤В ╨▒╤Л╤В╤М ╨╜╨╡╨▓╨╡╤А╨╜╤Л╨╝. [D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lp7pbm\\cmTC_d4a07.vcxproj]
         
         
-        "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-89jokd\\cmTC_a6ce0.vcxproj" (╤Ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) (1) ->
+        "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lp7pbm\\cmTC_d4a07.vcxproj" (╤Ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) (1) ->
         (╨ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В SetModuleDependencies) -> 
-          D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-89jokd\\src.cxx(1,10): fatal  error C1083: тХР╤Е ╤Ф╤Д╤А╤Е╨Д╤С┬а ╤О╨Д╤К╨БтИЪ╨ДтДЦ ╨З╤А╤Й╤Л ╤В╤К╤ЛтЦа╤Ю╤Е╤Н╤И╤Е: pthread.h: No such file or directory, [D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-89jokd\\cmTC_a6ce0.vcxproj]
-          D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-89jokd\\src.cxx(1,10): error C1083: ╨Э╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ ╨▓╨║╨╗╤О╤З╨╡╨╜╨╕╨╡: pthread.h: No such file or directory, [D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-89jokd\\cmTC_a6ce0.vcxproj]
+          D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lp7pbm\\src.cxx(1,10): fatal  error C1083: тХР╤Е ╤Ф╤Д╤А╤Е╨Д╤С┬а ╤О╨Д╤К╨БтИЪ╨ДтДЦ ╨З╤А╤Й╤Л ╤В╤К╤ЛтЦа╤Ю╤Е╤Н╤И╤Е: pthread.h: No such file or directory, [D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lp7pbm\\cmTC_d4a07.vcxproj]
+          D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lp7pbm\\src.cxx(1,10): error C1083: ╨Э╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ ╨▓╨║╨╗╤О╤З╨╡╨╜╨╕╨╡: pthread.h: No such file or directory, [D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lp7pbm\\cmTC_d4a07.vcxproj]
         
         
-        "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-89jokd\\cmTC_a6ce0.vcxproj" (╤Ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) (1) ->
+        "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lp7pbm\\cmTC_d4a07.vcxproj" (╤Ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) (1) ->
         (╨ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ClCompile) -> 
-          D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-89jokd\\src.cxx(1,10): error C1083: ╨Э╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ ╨▓╨║╨╗╤О╤З╨╡╨╜╨╕╨╡: pthread.h: No such file or directory, [D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-89jokd\\cmTC_a6ce0.vcxproj]
+          D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lp7pbm\\src.cxx(1,10): error C1083: ╨Э╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ ╨▓╨║╨╗╤О╤З╨╡╨╜╨╕╨╡: pthread.h: No such file or directory, [D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lp7pbm\\cmTC_d4a07.vcxproj]
         
             ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 1
             ╨Ю╤И╨╕╨▒╨╛╨║: 3
         
-        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:01.45
+        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:01.14
         
       exitCode: 1
   -
@@ -5170,8 +5169,8 @@ events:
     checks:
       - "Looking for pthread_create in pthreads"
     directories:
-      source: "D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-qz24p3"
-      binary: "D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-qz24p3"
+      source: "D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-v44ii5"
+      binary: "D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-v44ii5"
     cmakeVariables:
       CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
       CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
@@ -5185,51 +5184,51 @@ events:
       variable: "CMAKE_HAVE_PTHREADS_CREATE"
       cached: true
       stdout: |
-        Change Dir: 'D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-qz24p3'
+        Change Dir: 'D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-v44ii5'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_b9bf0.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_0edad.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
         ╨Т╨╡╤А╤Б╨╕╤П MSBuild 17.14.40+3e7442088 ╨┤╨╗╤П .NET Framework
-        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 23.12.2026 18:28:26.
+        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 26.12.2026 16:33:09.
         
-        ╨Я╤А╨╛╨╡╨║╤В "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qz24p3\\cmTC_b9bf0.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        ╨Я╤А╨╛╨╡╨║╤В "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-v44ii5\\cmTC_0edad.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
         PrepareForBuild:
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_b9bf0.dir\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_0edad.dir\\Debug\\".
           ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qz24p3\\Debug\\".
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_b9bf0.dir\\Debug\\cmTC_b9bf0.tlog\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-v44ii5\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_0edad.dir\\Debug\\cmTC_0edad.tlog\\".
         InitializeBuildStatus:
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_b9bf0.dir\\Debug\\cmTC_b9bf0.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
-          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_b9bf0.dir\\Debug\\cmTC_b9bf0.tlog\\unsuccessfulbuild".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_0edad.dir\\Debug\\cmTC_0edad.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_0edad.dir\\Debug\\cmTC_0edad.tlog\\unsuccessfulbuild".
         SetModuleDependencies:
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_b9bf0.dir\\Debug\\cmTC_b9bf0_MD.tlog\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_0edad.dir\\Debug\\cmTC_0edad_MD.tlog\\".
           ╨Я╤А╨╛╨▓╨╡╤А╨║╨░ ╨╕╤Б╤В╨╛╤З╨╜╨╕╨║╨╛╨▓ ╨╜╨░ ╨╜╨░╨╗╨╕╤З╨╕╨╡ ╨╖╨░╨▓╨╕╤Б╨╕╨╝╨╛╤Б╤В╨╡╨╣ ╨╝╨╛╨┤╤Г╨╗╤ПтАж
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /FS /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /std:c++20 /ifcOutput "cmTC_b9bf0.dir\\Debug\\\\" /scanDependencies "cmTC_b9bf0.dir\\Debug\\\\" /Fo"cmTC_b9bf0.dir\\Debug\\\\" /Fd"cmTC_b9bf0.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qz24p3\\CheckFunctionExists.cxx"
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /FS /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /std:c++20 /ifcOutput "cmTC_0edad.dir\\Debug\\\\" /scanDependencies "cmTC_0edad.dir\\Debug\\\\" /Fo"cmTC_0edad.dir\\Debug\\\\" /Fd"cmTC_0edad.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-v44ii5\\CheckFunctionExists.cxx"
           ╨Ю╨┐╤В╨╕╨╝╨╕╨╖╨╕╤А╤Г╤О╤Й╨╕╨╣ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А Microsoft (R) C/C++ ╨▓╨╡╤А╤Б╨╕╨╕ 19.44.35225 ╨┤╨╗╤П x64
           (C) ╨Ъ╨╛╤А╨┐╨╛╤А╨░╤Ж╨╕╤П ╨Ь╨░╨╣╨║╤А╨╛╤Б╨╛╤Д╤В (Microsoft Corporation).  ╨Т╤Б╨╡ ╨┐╤А╨░╨▓╨░ ╨╖╨░╤Й╨╕╤Й╨╡╨╜╤Л.
-          cl /c /Zi /W3 /WX- /diagnostics:column /FS /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /std:c++20 /ifcOutput "cmTC_b9bf0.dir\\Debug\\\\" /scanDependencies "cmTC_b9bf0.dir\\Debug\\\\" /Fo"cmTC_b9bf0.dir\\Debug\\\\" /Fd"cmTC_b9bf0.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qz24p3\\CheckFunctionExists.cxx"
+          cl /c /Zi /W3 /WX- /diagnostics:column /FS /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /std:c++20 /ifcOutput "cmTC_0edad.dir\\Debug\\\\" /scanDependencies "cmTC_0edad.dir\\Debug\\\\" /Fo"cmTC_0edad.dir\\Debug\\\\" /Fd"cmTC_0edad.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-v44ii5\\CheckFunctionExists.cxx"
           CheckFunctionExists.cxx
         ClCompile:
           ╨Ъ╨╛╨╝╨┐╨╕╨╗╤П╤Ж╨╕╤ПтАж
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /FS /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /std:c++20 /ifcOutput "cmTC_b9bf0.dir\\Debug\\\\" /Fo"cmTC_b9bf0.dir\\Debug\\\\" /Fd"cmTC_b9bf0.dir\\Debug\\vc143.pdb" /sourceDependencies "cmTC_b9bf0.dir\\Debug\\.d.json" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qz24p3\\CheckFunctionExists.cxx"
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /FS /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /std:c++20 /ifcOutput "cmTC_0edad.dir\\Debug\\\\" /Fo"cmTC_0edad.dir\\Debug\\\\" /Fd"cmTC_0edad.dir\\Debug\\vc143.pdb" /sourceDependencies "cmTC_0edad.dir\\Debug\\.d.json" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-v44ii5\\CheckFunctionExists.cxx"
           ╨Ю╨┐╤В╨╕╨╝╨╕╨╖╨╕╤А╤Г╤О╤Й╨╕╨╣ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А Microsoft (R) C/C++ ╨▓╨╡╤А╤Б╨╕╨╕ 19.44.35225 ╨┤╨╗╤П x64
           (C) ╨Ъ╨╛╤А╨┐╨╛╤А╨░╤Ж╨╕╤П ╨Ь╨░╨╣╨║╤А╨╛╤Б╨╛╤Д╤В (Microsoft Corporation).  ╨Т╤Б╨╡ ╨┐╤А╨░╨▓╨░ ╨╖╨░╤Й╨╕╤Й╨╡╨╜╤Л.
-          cl /c /Zi /W3 /WX- /diagnostics:column /FS /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /std:c++20 /ifcOutput "cmTC_b9bf0.dir\\Debug\\\\" /Fo"cmTC_b9bf0.dir\\Debug\\\\" /Fd"cmTC_b9bf0.dir\\Debug\\vc143.pdb" /sourceDependencies "cmTC_b9bf0.dir\\Debug\\.d.json" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qz24p3\\CheckFunctionExists.cxx"
+          cl /c /Zi /W3 /WX- /diagnostics:column /FS /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /std:c++20 /ifcOutput "cmTC_0edad.dir\\Debug\\\\" /Fo"cmTC_0edad.dir\\Debug\\\\" /Fd"cmTC_0edad.dir\\Debug\\vc143.pdb" /sourceDependencies "cmTC_0edad.dir\\Debug\\.d.json" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-v44ii5\\CheckFunctionExists.cxx"
           CheckFunctionExists.cxx
         Link:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qz24p3\\Debug\\cmTC_b9bf0.exe" /INCREMENTAL /ILK:"cmTC_b9bf0.dir\\Debug\\cmTC_b9bf0.ilk" /NOLOGO pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-qz24p3/Debug/cmTC_b9bf0.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-qz24p3/Debug/cmTC_b9bf0.lib" /MACHINE:X64  /machine:x64 cmTC_b9bf0.dir\\Debug\\CheckFunctionExists.obj
-        LINK : fatal error LNK1104: ╨╜╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ "pthreads.lib" [D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qz24p3\\cmTC_b9bf0.vcxproj]
-        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qz24p3\\cmTC_b9bf0.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) ╤Б ╨╛╤И╨╕╨▒╨║╨╛╨╣.
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-v44ii5\\Debug\\cmTC_0edad.exe" /INCREMENTAL /ILK:"cmTC_0edad.dir\\Debug\\cmTC_0edad.ilk" /NOLOGO pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-v44ii5/Debug/cmTC_0edad.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-v44ii5/Debug/cmTC_0edad.lib" /MACHINE:X64  /machine:x64 cmTC_0edad.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: ╨╜╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ "pthreads.lib" [D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-v44ii5\\cmTC_0edad.vcxproj]
+        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-v44ii5\\cmTC_0edad.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) ╤Б ╨╛╤И╨╕╨▒╨║╨╛╨╣.
         
         ╨Ю╤И╨╕╨▒╨║╨░ ╤Б╨▒╨╛╤А╨║╨╕.
         
-        "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qz24p3\\cmTC_b9bf0.vcxproj" (╤Ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) (1) ->
+        "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-v44ii5\\cmTC_0edad.vcxproj" (╤Ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) (1) ->
         (╨ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В Link) -> 
-          LINK : fatal error LNK1104: ╨╜╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ "pthreads.lib" [D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qz24p3\\cmTC_b9bf0.vcxproj]
+          LINK : fatal error LNK1104: ╨╜╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ "pthreads.lib" [D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-v44ii5\\cmTC_0edad.vcxproj]
         
             ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
             ╨Ю╤И╨╕╨▒╨╛╨║: 1
         
-        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:01.03
+        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:01.15
         
       exitCode: 1
   -
@@ -5249,8 +5248,8 @@ events:
     checks:
       - "Looking for pthread_create in pthread"
     directories:
-      source: "D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-s9e585"
-      binary: "D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-s9e585"
+      source: "D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-k72vgj"
+      binary: "D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-k72vgj"
     cmakeVariables:
       CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
       CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
@@ -5264,51 +5263,51 @@ events:
       variable: "CMAKE_HAVE_PTHREAD_CREATE"
       cached: true
       stdout: |
-        Change Dir: 'D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-s9e585'
+        Change Dir: 'D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-k72vgj'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_4eb3e.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_2b255.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
         ╨Т╨╡╤А╤Б╨╕╤П MSBuild 17.14.40+3e7442088 ╨┤╨╗╤П .NET Framework
-        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 23.12.2026 18:28:28.
+        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 26.12.2026 16:33:11.
         
-        ╨Я╤А╨╛╨╡╨║╤В "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s9e585\\cmTC_4eb3e.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        ╨Я╤А╨╛╨╡╨║╤В "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k72vgj\\cmTC_2b255.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
         PrepareForBuild:
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_4eb3e.dir\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_2b255.dir\\Debug\\".
           ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s9e585\\Debug\\".
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_4eb3e.dir\\Debug\\cmTC_4eb3e.tlog\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k72vgj\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_2b255.dir\\Debug\\cmTC_2b255.tlog\\".
         InitializeBuildStatus:
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_4eb3e.dir\\Debug\\cmTC_4eb3e.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
-          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_4eb3e.dir\\Debug\\cmTC_4eb3e.tlog\\unsuccessfulbuild".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_2b255.dir\\Debug\\cmTC_2b255.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_2b255.dir\\Debug\\cmTC_2b255.tlog\\unsuccessfulbuild".
         SetModuleDependencies:
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_4eb3e.dir\\Debug\\cmTC_4eb3e_MD.tlog\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_2b255.dir\\Debug\\cmTC_2b255_MD.tlog\\".
           ╨Я╤А╨╛╨▓╨╡╤А╨║╨░ ╨╕╤Б╤В╨╛╤З╨╜╨╕╨║╨╛╨▓ ╨╜╨░ ╨╜╨░╨╗╨╕╤З╨╕╨╡ ╨╖╨░╨▓╨╕╤Б╨╕╨╝╨╛╤Б╤В╨╡╨╣ ╨╝╨╛╨┤╤Г╨╗╤ПтАж
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /FS /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /std:c++20 /ifcOutput "cmTC_4eb3e.dir\\Debug\\\\" /scanDependencies "cmTC_4eb3e.dir\\Debug\\\\" /Fo"cmTC_4eb3e.dir\\Debug\\\\" /Fd"cmTC_4eb3e.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s9e585\\CheckFunctionExists.cxx"
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /FS /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /std:c++20 /ifcOutput "cmTC_2b255.dir\\Debug\\\\" /scanDependencies "cmTC_2b255.dir\\Debug\\\\" /Fo"cmTC_2b255.dir\\Debug\\\\" /Fd"cmTC_2b255.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k72vgj\\CheckFunctionExists.cxx"
           ╨Ю╨┐╤В╨╕╨╝╨╕╨╖╨╕╤А╤Г╤О╤Й╨╕╨╣ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А Microsoft (R) C/C++ ╨▓╨╡╤А╤Б╨╕╨╕ 19.44.35225 ╨┤╨╗╤П x64
           (C) ╨Ъ╨╛╤А╨┐╨╛╤А╨░╤Ж╨╕╤П ╨Ь╨░╨╣╨║╤А╨╛╤Б╨╛╤Д╤В (Microsoft Corporation).  ╨Т╤Б╨╡ ╨┐╤А╨░╨▓╨░ ╨╖╨░╤Й╨╕╤Й╨╡╨╜╤Л.
-          cl /c /Zi /W3 /WX- /diagnostics:column /FS /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /std:c++20 /ifcOutput "cmTC_4eb3e.dir\\Debug\\\\" /scanDependencies "cmTC_4eb3e.dir\\Debug\\\\" /Fo"cmTC_4eb3e.dir\\Debug\\\\" /Fd"cmTC_4eb3e.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s9e585\\CheckFunctionExists.cxx"
+          cl /c /Zi /W3 /WX- /diagnostics:column /FS /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /std:c++20 /ifcOutput "cmTC_2b255.dir\\Debug\\\\" /scanDependencies "cmTC_2b255.dir\\Debug\\\\" /Fo"cmTC_2b255.dir\\Debug\\\\" /Fd"cmTC_2b255.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k72vgj\\CheckFunctionExists.cxx"
           CheckFunctionExists.cxx
         ClCompile:
           ╨Ъ╨╛╨╝╨┐╨╕╨╗╤П╤Ж╨╕╤ПтАж
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /FS /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /std:c++20 /ifcOutput "cmTC_4eb3e.dir\\Debug\\\\" /Fo"cmTC_4eb3e.dir\\Debug\\\\" /Fd"cmTC_4eb3e.dir\\Debug\\vc143.pdb" /sourceDependencies "cmTC_4eb3e.dir\\Debug\\.d.json" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s9e585\\CheckFunctionExists.cxx"
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /FS /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /std:c++20 /ifcOutput "cmTC_2b255.dir\\Debug\\\\" /Fo"cmTC_2b255.dir\\Debug\\\\" /Fd"cmTC_2b255.dir\\Debug\\vc143.pdb" /sourceDependencies "cmTC_2b255.dir\\Debug\\.d.json" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k72vgj\\CheckFunctionExists.cxx"
           ╨Ю╨┐╤В╨╕╨╝╨╕╨╖╨╕╤А╤Г╤О╤Й╨╕╨╣ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А Microsoft (R) C/C++ ╨▓╨╡╤А╤Б╨╕╨╕ 19.44.35225 ╨┤╨╗╤П x64
           (C) ╨Ъ╨╛╤А╨┐╨╛╤А╨░╤Ж╨╕╤П ╨Ь╨░╨╣╨║╤А╨╛╤Б╨╛╤Д╤В (Microsoft Corporation).  ╨Т╤Б╨╡ ╨┐╤А╨░╨▓╨░ ╨╖╨░╤Й╨╕╤Й╨╡╨╜╤Л.
-          cl /c /Zi /W3 /WX- /diagnostics:column /FS /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /std:c++20 /ifcOutput "cmTC_4eb3e.dir\\Debug\\\\" /Fo"cmTC_4eb3e.dir\\Debug\\\\" /Fd"cmTC_4eb3e.dir\\Debug\\vc143.pdb" /sourceDependencies "cmTC_4eb3e.dir\\Debug\\.d.json" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s9e585\\CheckFunctionExists.cxx"
+          cl /c /Zi /W3 /WX- /diagnostics:column /FS /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /std:c++20 /ifcOutput "cmTC_2b255.dir\\Debug\\\\" /Fo"cmTC_2b255.dir\\Debug\\\\" /Fd"cmTC_2b255.dir\\Debug\\vc143.pdb" /sourceDependencies "cmTC_2b255.dir\\Debug\\.d.json" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k72vgj\\CheckFunctionExists.cxx"
           CheckFunctionExists.cxx
         Link:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s9e585\\Debug\\cmTC_4eb3e.exe" /INCREMENTAL /ILK:"cmTC_4eb3e.dir\\Debug\\cmTC_4eb3e.ilk" /NOLOGO pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-s9e585/Debug/cmTC_4eb3e.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-s9e585/Debug/cmTC_4eb3e.lib" /MACHINE:X64  /machine:x64 cmTC_4eb3e.dir\\Debug\\CheckFunctionExists.obj
-        LINK : fatal error LNK1104: ╨╜╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ "pthread.lib" [D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s9e585\\cmTC_4eb3e.vcxproj]
-        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s9e585\\cmTC_4eb3e.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) ╤Б ╨╛╤И╨╕╨▒╨║╨╛╨╣.
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k72vgj\\Debug\\cmTC_2b255.exe" /INCREMENTAL /ILK:"cmTC_2b255.dir\\Debug\\cmTC_2b255.ilk" /NOLOGO pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-k72vgj/Debug/cmTC_2b255.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-k72vgj/Debug/cmTC_2b255.lib" /MACHINE:X64  /machine:x64 cmTC_2b255.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: ╨╜╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ "pthread.lib" [D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k72vgj\\cmTC_2b255.vcxproj]
+        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k72vgj\\cmTC_2b255.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) ╤Б ╨╛╤И╨╕╨▒╨║╨╛╨╣.
         
         ╨Ю╤И╨╕╨▒╨║╨░ ╤Б╨▒╨╛╤А╨║╨╕.
         
-        "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s9e585\\cmTC_4eb3e.vcxproj" (╤Ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) (1) ->
+        "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k72vgj\\cmTC_2b255.vcxproj" (╤Ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) (1) ->
         (╨ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В Link) -> 
-          LINK : fatal error LNK1104: ╨╜╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ "pthread.lib" [D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-s9e585\\cmTC_4eb3e.vcxproj]
+          LINK : fatal error LNK1104: ╨╜╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ "pthread.lib" [D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k72vgj\\cmTC_2b255.vcxproj]
         
             ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
             ╨Ю╤И╨╕╨▒╨╛╨║: 1
         
-        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:01.00
+        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:01.05
         
       exitCode: 1
   -
@@ -18881,8 +18880,8 @@ events:
     checks:
       - "Looking for C++ include filesystem"
     directories:
-      source: "D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-vap927"
-      binary: "D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-vap927"
+      source: "D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-96dvwz"
+      binary: "D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-96dvwz"
     cmakeVariables:
       CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
       CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
@@ -18896,40 +18895,40 @@ events:
       variable: "_CXX_FILESYSTEM_HAVE_HEADER"
       cached: true
       stdout: |
-        Change Dir: 'D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-vap927'
+        Change Dir: 'D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-96dvwz'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_6ec2c.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_cb957.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
         ╨Т╨╡╤А╤Б╨╕╤П MSBuild 17.14.40+3e7442088 ╨┤╨╗╤П .NET Framework
-        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 23.12.2026 18:28:31.
+        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 26.12.2026 16:33:15.
         
-        ╨Я╤А╨╛╨╡╨║╤В "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-vap927\\cmTC_6ec2c.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        ╨Я╤А╨╛╨╡╨║╤В "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-96dvwz\\cmTC_cb957.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
         PrepareForBuild:
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_6ec2c.dir\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_cb957.dir\\Debug\\".
           ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-vap927\\Debug\\".
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_6ec2c.dir\\Debug\\cmTC_6ec2c.tlog\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-96dvwz\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_cb957.dir\\Debug\\cmTC_cb957.tlog\\".
         InitializeBuildStatus:
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_6ec2c.dir\\Debug\\cmTC_6ec2c.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
-          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_6ec2c.dir\\Debug\\cmTC_6ec2c.tlog\\unsuccessfulbuild".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_cb957.dir\\Debug\\cmTC_cb957.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_cb957.dir\\Debug\\cmTC_cb957.tlog\\unsuccessfulbuild".
         ClCompile:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /std:c++17 /Fo"cmTC_6ec2c.dir\\Debug\\\\" /Fd"cmTC_6ec2c.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-vap927\\CheckIncludeFile.cxx"
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /std:c++17 /Fo"cmTC_cb957.dir\\Debug\\\\" /Fd"cmTC_cb957.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-96dvwz\\CheckIncludeFile.cxx"
           ╨Ю╨┐╤В╨╕╨╝╨╕╨╖╨╕╤А╤Г╤О╤Й╨╕╨╣ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А Microsoft (R) C/C++ ╨▓╨╡╤А╤Б╨╕╨╕ 19.44.35225 ╨┤╨╗╤П x64
           (C) ╨Ъ╨╛╤А╨┐╨╛╤А╨░╤Ж╨╕╤П ╨Ь╨░╨╣╨║╤А╨╛╤Б╨╛╤Д╤В (Microsoft Corporation).  ╨Т╤Б╨╡ ╨┐╤А╨░╨▓╨░ ╨╖╨░╤Й╨╕╤Й╨╡╨╜╤Л.
-          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /std:c++17 /Fo"cmTC_6ec2c.dir\\Debug\\\\" /Fd"cmTC_6ec2c.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-vap927\\CheckIncludeFile.cxx"
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /std:c++17 /Fo"cmTC_cb957.dir\\Debug\\\\" /Fd"cmTC_cb957.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-96dvwz\\CheckIncludeFile.cxx"
           CheckIncludeFile.cxx
         Link:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-vap927\\Debug\\cmTC_6ec2c.exe" /INCREMENTAL /ILK:"cmTC_6ec2c.dir\\Debug\\cmTC_6ec2c.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-vap927/Debug/cmTC_6ec2c.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-vap927/Debug/cmTC_6ec2c.lib" /MACHINE:X64  /machine:x64 cmTC_6ec2c.dir\\Debug\\CheckIncludeFile.obj
-          cmTC_6ec2c.vcxproj -> D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-vap927\\Debug\\cmTC_6ec2c.exe
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-96dvwz\\Debug\\cmTC_cb957.exe" /INCREMENTAL /ILK:"cmTC_cb957.dir\\Debug\\cmTC_cb957.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-96dvwz/Debug/cmTC_cb957.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-96dvwz/Debug/cmTC_cb957.lib" /MACHINE:X64  /machine:x64 cmTC_cb957.dir\\Debug\\CheckIncludeFile.obj
+          cmTC_cb957.vcxproj -> D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-96dvwz\\Debug\\cmTC_cb957.exe
         FinalizeBuildStatus:
-          ╨д╨░╨╣╨╗ "cmTC_6ec2c.dir\\Debug\\cmTC_6ec2c.tlog\\unsuccessfulbuild" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
-          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_6ec2c.dir\\Debug\\cmTC_6ec2c.tlog\\cmTC_6ec2c.lastbuildstate".
-        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-vap927\\cmTC_6ec2c.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+          ╨д╨░╨╣╨╗ "cmTC_cb957.dir\\Debug\\cmTC_cb957.tlog\\unsuccessfulbuild" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_cb957.dir\\Debug\\cmTC_cb957.tlog\\cmTC_cb957.lastbuildstate".
+        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-96dvwz\\cmTC_cb957.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
         
         ╨б╨▒╨╛╤А╨║╨░ ╤Г╤Б╨┐╨╡╤И╨╜╨╛ ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░.
             ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
             ╨Ю╤И╨╕╨▒╨╛╨║: 0
         
-        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:02.36
+        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:02.24
         
       exitCode: 0
   -
@@ -18947,8 +18946,8 @@ events:
     checks:
       - "Performing Test CXX_FILESYSTEM_NO_LINK_NEEDED"
     directories:
-      source: "D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-ayhhun"
-      binary: "D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-ayhhun"
+      source: "D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-t4ylb5"
+      binary: "D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-t4ylb5"
     cmakeVariables:
       CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
       CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
@@ -18962,40 +18961,40 @@ events:
       variable: "CXX_FILESYSTEM_NO_LINK_NEEDED_COMPILED"
       cached: true
       stdout: |
-        Change Dir: 'D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-ayhhun'
+        Change Dir: 'D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-t4ylb5'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_c1ac5.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_ce901.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
         ╨Т╨╡╤А╤Б╨╕╤П MSBuild 17.14.40+3e7442088 ╨┤╨╗╤П .NET Framework
-        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 23.12.2026 18:28:34.
+        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 26.12.2026 16:33:17.
         
-        ╨Я╤А╨╛╨╡╨║╤В "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ayhhun\\cmTC_c1ac5.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        ╨Я╤А╨╛╨╡╨║╤В "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-t4ylb5\\cmTC_ce901.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
         PrepareForBuild:
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_c1ac5.dir\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_ce901.dir\\Debug\\".
           ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ayhhun\\Debug\\".
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_c1ac5.dir\\Debug\\cmTC_c1ac5.tlog\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-t4ylb5\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_ce901.dir\\Debug\\cmTC_ce901.tlog\\".
         InitializeBuildStatus:
-          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_c1ac5.dir\\Debug\\cmTC_c1ac5.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
-          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_c1ac5.dir\\Debug\\cmTC_c1ac5.tlog\\unsuccessfulbuild".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_ce901.dir\\Debug\\cmTC_ce901.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_ce901.dir\\Debug\\cmTC_ce901.tlog\\unsuccessfulbuild".
         ClCompile:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CXX_FILESYSTEM_NO_LINK_NEEDED /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /std:c++17 /Fo"cmTC_c1ac5.dir\\Debug\\\\" /Fd"cmTC_c1ac5.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ayhhun\\src.cxx"
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CXX_FILESYSTEM_NO_LINK_NEEDED /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /std:c++17 /Fo"cmTC_ce901.dir\\Debug\\\\" /Fd"cmTC_ce901.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-t4ylb5\\src.cxx"
           ╨Ю╨┐╤В╨╕╨╝╨╕╨╖╨╕╤А╤Г╤О╤Й╨╕╨╣ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А Microsoft (R) C/C++ ╨▓╨╡╤А╤Б╨╕╨╕ 19.44.35225 ╨┤╨╗╤П x64
           (C) ╨Ъ╨╛╤А╨┐╨╛╤А╨░╤Ж╨╕╤П ╨Ь╨░╨╣╨║╤А╨╛╤Б╨╛╤Д╤В (Microsoft Corporation).  ╨Т╤Б╨╡ ╨┐╤А╨░╨▓╨░ ╨╖╨░╤Й╨╕╤Й╨╡╨╜╤Л.
-          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CXX_FILESYSTEM_NO_LINK_NEEDED /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /std:c++17 /Fo"cmTC_c1ac5.dir\\Debug\\\\" /Fd"cmTC_c1ac5.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ayhhun\\src.cxx"
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CXX_FILESYSTEM_NO_LINK_NEEDED /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /std:c++17 /Fo"cmTC_ce901.dir\\Debug\\\\" /Fd"cmTC_ce901.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-t4ylb5\\src.cxx"
           src.cxx
         Link:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ayhhun\\Debug\\cmTC_c1ac5.exe" /INCREMENTAL /ILK:"cmTC_c1ac5.dir\\Debug\\cmTC_c1ac5.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-ayhhun/Debug/cmTC_c1ac5.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-ayhhun/Debug/cmTC_c1ac5.lib" /MACHINE:X64  /machine:x64 cmTC_c1ac5.dir\\Debug\\src.obj
-          cmTC_c1ac5.vcxproj -> D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ayhhun\\Debug\\cmTC_c1ac5.exe
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-t4ylb5\\Debug\\cmTC_ce901.exe" /INCREMENTAL /ILK:"cmTC_ce901.dir\\Debug\\cmTC_ce901.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-t4ylb5/Debug/cmTC_ce901.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/FWE/host/build/CMakeFiles/CMakeScratch/TryCompile-t4ylb5/Debug/cmTC_ce901.lib" /MACHINE:X64  /machine:x64 cmTC_ce901.dir\\Debug\\src.obj
+          cmTC_ce901.vcxproj -> D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-t4ylb5\\Debug\\cmTC_ce901.exe
         FinalizeBuildStatus:
-          ╨д╨░╨╣╨╗ "cmTC_c1ac5.dir\\Debug\\cmTC_c1ac5.tlog\\unsuccessfulbuild" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
-          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_c1ac5.dir\\Debug\\cmTC_c1ac5.tlog\\cmTC_c1ac5.lastbuildstate".
-        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ayhhun\\cmTC_c1ac5.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+          ╨д╨░╨╣╨╗ "cmTC_ce901.dir\\Debug\\cmTC_ce901.tlog\\unsuccessfulbuild" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_ce901.dir\\Debug\\cmTC_ce901.tlog\\cmTC_ce901.lastbuildstate".
+        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "D:\\FWE\\host\\build\\CMakeFiles\\CMakeScratch\\TryCompile-t4ylb5\\cmTC_ce901.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
         
         ╨б╨▒╨╛╤А╨║╨░ ╤Г╤Б╨┐╨╡╤И╨╜╨╛ ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░.
             ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
             ╨Ю╤И╨╕╨▒╨╛╨║: 0
         
-        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:02.71
+        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:02.60
         
       exitCode: 0
     runResult:

@@ -1,0 +1,1 @@
+void free_variables(char *wiki_name, char *wiki_language, char *page_title);

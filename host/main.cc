@@ -1,5 +1,5 @@
 #include <drogon/drogon.h>
-#include "controllers/create_wiki_controller.h"
+#include "controllers/WikiCtrl.h"
 using namespace drogon;
 int main() {
     drogon::app().addListener("0.0.0.0", 8080);

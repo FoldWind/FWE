@@ -1,0 +1,1 @@
+char* create_service_page_create_page_path(char *wiki_name, char *wiki_language);

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang = "[[language]]">
+<head>
+    <meta charset = "UTF-8">
+    <title>
+        [[title]]
+    </title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href = "/tools/[[language]]/[[nav_create_wiki_url]]">
+                [[nav_create_wiki]]
+            </a>
+            <a href = "/wikies/[[language]]/[[wiki_url]]/[[service_page_create_page_url]]/[[nav_create_page_url]]">
+                [[nav_create_page]]
+            </a>
+        </nav>
+    </header>
+    <main>
+        <h1>
+            [[title]]
+        </h1>
+        [[!content]]
+    </main>
+    <footer>
+    </footer>
+</body>
+</html>

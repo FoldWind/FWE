@@ -2,10 +2,10 @@
 #pragma once
 #include <drogon/DrTemplate.h>
 
-class Sozdat_viki : public drogon::DrTemplate<Sozdat_viki>
+class create_page : public drogon::DrTemplate<create_page>
 {
 public:
-	Sozdat_viki(){};
-	virtual ~Sozdat_viki(){};
+	create_page(){};
+	virtual ~create_page(){};
 	virtual std::string genText(const drogon::DrTemplateData &) override;
 };

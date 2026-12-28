@@ -1,0 +1,1 @@
+void create_page_function(char* path_page);
