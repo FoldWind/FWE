@@ -29,6 +29,21 @@
 ## Установка фреймворка «Drogon»
 - vcpkg install drogon:x64-windows
 - vcpkg install drogon[core,ctl,sqlite3,postgres,orm]:x64-windows --recurse
+## Копирование репозитория
+- git clone https://github.com/FoldWind/FWE
+# Эксплуатация
+## Запуск вики-движка
+- .\build\Release\services.exe  
+Исполнять команду в директории \host
+## Служебные страницы
+- http://localhost:8080/tools/ru/Создать%20вики  
+Русскоязычная служебная страница для создания вики
+## Вики-страницы
+- http://localhost:8080/wikies/<Язык вики>/<Название%20вики>/<Название%20вики-страницы>  
+Типичный путь для вики-страниц
+- http://localhost:8080/wikies/<Язык вики>/<Название%20вики>/<Название%20вики>  
+Типичный путь для заглавных вики-страниц
+# Обслуживание и модернизация
 ## Серверная часть
 ### Компиляция серверной части вики-движка
 - cmake --build build --config Release
