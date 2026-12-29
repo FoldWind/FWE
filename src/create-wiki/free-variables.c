@@ -1,8 +1,7 @@
 #include <stdlib.h>
-void free_variables(char *wiki_name, char *wiki_language, char *path_template, char *path_main_page_absolute)
+void free_variables(char *wiki_name, char *wiki_language, char *path_main_page)
 {
     free(wiki_name);
     free(wiki_language);
-    free(path_template);
-    free(path_main_page_absolute);
+    free(path_main_page);
 }

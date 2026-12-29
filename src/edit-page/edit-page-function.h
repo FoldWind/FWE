@@ -1,0 +1,1 @@
+void edit_page_function(char *page_fwt_path, char * page_path);
