@@ -1,0 +1,1 @@
+char* get_page_fwt_path(char *wiki_name, char *wiki_language, char* page_title);

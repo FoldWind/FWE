@@ -1,0 +1,1 @@
+char *get_page_title(int argc, char *argv[]);
