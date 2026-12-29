@@ -10,6 +10,9 @@
     <ClCompile Include="D:\FWE\host\build\create_page.cc">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="D:\FWE\host\build\edit_page.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
     <ClCompile Include="D:\FWE\host\build\wiki_page.cc">
       <Filter>Source Files</Filter>
     </ClCompile>
@@ -22,6 +25,9 @@
       <Filter>CMake Rules</Filter>
     </CustomBuild>
     <CustomBuild Include="D:\FWE\host\build\CMakeFiles\42e29513628bb473c6d07f3b70b3b4ec\create_page.h.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\FWE\host\build\CMakeFiles\42e29513628bb473c6d07f3b70b3b4ec\edit_page.h.rule">
       <Filter>CMake Rules</Filter>
     </CustomBuild>
     <CustomBuild Include="D:\FWE\host\build\CMakeFiles\42e29513628bb473c6d07f3b70b3b4ec\wiki_page.h.rule">

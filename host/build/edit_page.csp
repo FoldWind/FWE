@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang = "[[language]]">
+<head>
+    <meta charset = "UTF-8">
+    <title>
+        [[title]]
+    </title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href = "/tools/[[language]]/[[nav_create_wiki_url]]">
+                [[nav_create_wiki]]
+            </a>
+            <a href = "/wikies/[[language]]/[[wiki_url]]/[[service_page_create_page_url]]/[[nav_create_page_url]]">
+                [[nav_create_page]]
+            </a>
+        </nav>
+    </header>
+    <main>
+    <form method = "post" action = "/wikies/[[language_url]]/[[wiki_url]]/[[page_url]]">
+        <textarea name = "content" rows = "20" cols = "80">{{fwt_content}}</textarea>
+        <p>
+            <button type = "submit">
+                [[form_save]]
+            </button>
+        </p>
+    </form>
+    </main>
+    <footer>
+    </footer>
+</body>
+</html>

@@ -76,6 +76,7 @@ static const map<string, string>& labels()
         { "wiki", " вики" },
         { "page_exists", "Страница с таким названием уже существует." },
         { "create_page_failed", "Не удалось создать страницу." },
+        { "form_save", "Сохранить"},
     };
     return ru;
 }
@@ -104,6 +105,18 @@ static bool isBlank(const string& string_variable)
         if (!isspace(character))
             return false;
     return true;
+}
+void WikiCtrl::renderEditor(const function<void(const HttpResponsePtr&)>& callback, const string& wiki_language_normalized, const string& wiki_name_normalized, const string& page_name_normalized, const string& content_body)
+{
+    HttpViewData data;
+    insertLabels(data, wiki_language_normalized);
+    data.insert("language", wiki_language_normalized);
+    data.insert("wiki_url", urlPart(wiki_name_normalized));
+    data.insert("title", page_name_normalized);
+    data.insert("fwt_content", content_body);
+    data.insert("language_url", toUrl(wiki_language_normalized));
+    data.insert("page_url", toUrl(page_name_normalized));
+    callback(HttpResponse::newHttpViewResponse("edit_page", data));
 }
 void WikiCtrl::getPage(const HttpRequestPtr& req, function<void(const HttpResponsePtr&)>&& callback, const string& language, const string& wiki_name, const string& page_name)
 {
@@ -182,6 +195,7 @@ void WikiCtrl::getPage(const HttpRequestPtr& req, function<void(const HttpRespon
             data.insert("language", wiki_language_normalized);
             data.insert("wiki_url", toUrl(wiki_name_normalized));
             data.insert("title", page_name_normalized);
+            string href = "/tools/" + toUrl(language) + "/" + toUrl(translatable(language, "nav_create_wiki"));
             string content = "<p>" + translatable(wiki_language_normalized, "add_content") + "<a href = \"" + href + "\">" + translatable(wiki_language_normalized, "fill_content") + "</a>" + "!" + "</p>";
             data.insert("!content", content);
             callback(HttpResponse::newHttpViewResponse("wiki_page", data));
@@ -265,6 +279,77 @@ void WikiCtrl::createWiki(const HttpRequestPtr& req, function<void(const HttpRes
     resp->setStatusCode(k302Found);
     string full_wiki_name = safe_wiki_name + translatable(wiki_language_normalized, "wiki");
     resp->addHeader("Location", "/wikies/" + toUrl(wiki_language_normalized) + "/" + toUrl(full_wiki_name) + "/" + toUrl(full_wiki_name));
+    callback(resp);
+}
+void WikiCtrl::savePage(const HttpRequestPtr& req, function<void(const HttpResponsePtr&)>&& callback, const string& language, const string& wiki_name, const string& page_name)
+{
+    string wiki_language_normalized = normalizeName(language);
+    string wiki_name_normalized = normalizeName(wiki_name);
+    string page_name_normalized = normalizeName(page_name);
+    fs::path wiki_directory = utf8Path("views/wikies/") / utf8Path(wiki_language_normalized) / utf8Path(wiki_name_normalized);
+    if (!fs::exists(wiki_directory))
+    {
+        HttpViewData data;
+        insertLabels(data, wiki_language_normalized);
+        data.insert("language", wiki_language_normalized);
+        data.insert("wiki_url", toUrl(wiki_name_normalized));
+        string href = "/tools/" + toUrl(language) + "/" + toUrl(translatable(language, "nav_create_wiki"));
+        string content = "<p>" + translatable(wiki_language_normalized, "create_wiki") + "<a href = \"" + href + "\">" + translatable(wiki_language_normalized, "create_link") + "</a>" + "!" + "</p>";
+        data.insert("!content", content);
+        callback(HttpResponse::newHttpViewResponse("wiki_page", data));
+        return;
+    }
+    string content = req->getParameter("content");
+    fs::path fwt_file = wiki_directory / (utf8Path(page_name_normalized).wstring() + L".fwt");
+    fs::path safe_wiki_dir, safe_fwt;
+    try
+    {
+        safe_wiki_dir = fs::canonical(wiki_directory);
+        safe_fwt = fs::canonical(fwt_file);
+    }
+    catch (...)
+    {
+        auto resp = HttpResponse::newHttpResponse();
+        resp->setStatusCode(k400BadRequest);
+        callback(resp);
+        return;
+    }
+    if (safe_fwt.parent_path() != safe_wiki_dir)
+    {
+        auto resp = HttpResponse::newHttpResponse();
+        resp->setStatusCode(k403Forbidden);
+        resp->setBody("Доступ запрещён.");
+        callback(resp);
+        return;
+    }
+    ofstream fwt(safe_fwt, ios::binary);
+    if (!fwt.is_open())
+    {
+        auto resp = HttpResponse::newHttpResponse();
+        resp->setStatusCode(k500InternalServerError);
+        resp->setBody(translatable(wiki_language_normalized, "create_page_failed"));
+        callback(resp);
+        return;
+    }
+    fwt << content;
+    fwt.close();
+    fs::path exe = fs::current_path().parent_path() / "utils" / "edit_page.exe";
+    string command = exe.string() + " \"" + wiki_name_normalized + "\" \"" + wiki_language_normalized + "\" \"" + page_name_normalized + "\"";
+    LOG_INFO << "WIKI " << wiki_name_normalized << " language " << wiki_language_normalized << " PAGE " << page_name_normalized;
+    LOG_INFO << "CMD " << command;
+    int return_value = _wsystem(utf8ToWide(command).c_str());
+    if (return_value != 0)
+    {
+        LOG_ERROR << "convert_fwt failed, code " << return_value;
+        auto resp = HttpResponse::newHttpResponse();
+        resp->setStatusCode(k500InternalServerError);
+        resp->setBody(translatable(wiki_language_normalized, "create_page_failed"));
+        callback(resp);
+        return;
+    }
+    auto resp = HttpResponse::newHttpResponse();
+    resp->setStatusCode(k302Found);
+    resp->addHeader("Location", "/wikies/" + toUrl(wiki_language_normalized) + "/" + toUrl(wiki_name_normalized) + "/" + toUrl(page_name_normalized));
     callback(resp);
 }
 void WikiCtrl::getCreateSpecialPageCreatePage(const HttpRequestPtr& req, function<void(const HttpResponsePtr&)>&& callback, const string& language, const string& wiki_name, const string& service_page, const string& create_page_page)

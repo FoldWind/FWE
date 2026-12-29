@@ -43,6 +43,7 @@ file(GLOB_RECURSE NEW_GLOB LIST_DIRECTORIES false "D:/FWE/host/views/*.csp")
 set(OLD_GLOB
   "D:/FWE/host/views/tools/create_wiki.csp"
   "D:/FWE/host/views/wikies/create_page.csp"
+  "D:/FWE/host/views/wikies/edit_page.csp"
   "D:/FWE/host/views/wikies/wiki_page.csp"
   )
 if(NOT "${NEW_GLOB}" STREQUAL "${OLD_GLOB}")

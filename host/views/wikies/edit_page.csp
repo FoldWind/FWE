@@ -19,7 +19,7 @@
     </header>
     <main>
     <form method = "post" action = "/wikies/[[language_url]]/[[wiki_url]]/[[page_url]]">
-        <textarea name = "content" rows = "20" cols = "80">[[fwt_content]]</textarea>
+        <textarea name = "content" rows = "20" cols = "80">{{fwt_content}}</textarea>
         <p>
             <button type = "submit">
                 [[form_save]]
