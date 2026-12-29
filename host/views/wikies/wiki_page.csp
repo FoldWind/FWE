@@ -15,6 +15,9 @@
             <a href = "/wikies/[[language]]/[[wiki_url]]/[[service_page_create_page_url]]/[[nav_create_page_url]]">
                 [[nav_create_page]]
             </a>
+            <a href = "/wikies/[[language]]/[[wiki_url]]/[[service_page_create_page_url]]/[[nav_create_page_url]]?action=edit">
+                [[nav_edit_page]]
+            </a>
         </nav>
     </header>
     <main>
